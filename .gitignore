@@ -1,0 +1,6 @@
+# Built programs and files the planner or tests create
+planner
+test_runner
+saved_state.txt
+t_*.txt
+__pycache__/

@@ -1,0 +1,4500 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="1GxI--n6I8KOaVBhIXhBigA6dDYiM23PP">
+	<ex:extension>base64;Co4BCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAAGgIIAA</ex:extension>
+	<name>GIKI Campus Evacuation Map</name>
+	<gx:CascadingStyle kml:id="__managed_style_07D1C66326438F767774_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>2.13333</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_07D1C66326438F767774">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_07D1C66326438F767774_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_07D1C66326438F767774_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_07D1C66326438F767774_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>1.42222</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_05B4C97604438F767777_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.13333</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_05B4C97604438F767777_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.42222</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_05B4C97604438F767777">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_05B4C97604438F767777_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_05B4C97604438F767777_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_086069EFEB438F767764_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.13333</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_086069EFEB438F767764_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.42222</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_086069EFEB438F767764">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_086069EFEB438F767764_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_086069EFEB438F767764_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="safe_zone"><IconStyle><scale>1.3</scale><Icon><href>https://earth.google.com/earth/document/icon?color=0f9d58&amp;id=2000&amp;scale=4</href></Icon><hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/></IconStyle><LabelStyle><color>ff58c90f</color></LabelStyle></Style>
+	<Placemark id="0F98551A5E4356811864">
+		<name>Hostel 10</name>
+		<LookAt>
+			<longitude>72.64006842850256</longitude>
+			<latitude>34.06907696101808</latitude>
+			<altitude>348.0382622724168</altitude>
+			<heading>-13.45297989774179</heading>
+			<tilt>27.33927860106963</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>530.8819862315431</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.63947087970467,34.06865939794809,347.0363382770213</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D998994234356815477">
+		<name>Hostel 9</name>
+		<LookAt>
+			<longitude>72.64006842850256</longitude>
+			<latitude>34.06907696101808</latitude>
+			<altitude>348.0382622724168</altitude>
+			<heading>-13.45297989774179</heading>
+			<tilt>27.33927860106963</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>530.8819862315431</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64032164487149,34.06872516477341,347.2781899595426</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0FCAC0A7F84356819A84">
+		<name>Hostel 1</name>
+		<LookAt>
+			<longitude>72.63965022209798</longitude>
+			<latitude>34.06912590547768</latitude>
+			<altitude>348.8128869573644</altitude>
+			<heading>-13.4528401929394</heading>
+			<tilt>27.33814795729969</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>257.0967560374629</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64034480795995,34.06891736299718,348.6368820155428</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D348D677543568236E3">
+		<name>FBS</name>
+		<LookAt>
+			<longitude>72.64208194821087</longitude>
+			<latitude>34.07009297904772</latitude>
+			<altitude>351.1628921173225</altitude>
+			<heading>-13.45133281676949</heading>
+			<tilt>27.33942136547807</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>565.4526272670046</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64265379231512,34.06964107171977,347.9395047977141</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="081016DA8E4356830026">
+		<name>AHA Auditorium</name>
+		<LookAt>
+			<longitude>72.64387905084156</longitude>
+			<latitude>34.0701844293035</latitude>
+			<altitude>350.366006760009</altitude>
+			<heading>-13.45032608192126</heading>
+			<tilt>27.33942507034158</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>566.3497394278239</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64394221078837,34.06989444606471,347.4561329003523</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E12A6DE1F4356838860">
+		<name>Brabers Building</name>
+		<LookAt>
+			<longitude>72.64417846384639</longitude>
+			<latitude>34.07182536709441</latitude>
+			<altitude>363.5222462373924</altitude>
+			<heading>-9.999447900152646</heading>
+			<tilt>27.34045889175071</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>816.6911755334877</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64504321444252,34.07153864271022,358.8852391979193</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="012272A32E4356959DB4">
+		<name>Sports Complex</name>
+		<description>Indoor building, evacuated like other buildings (no longer a safe zone).</description><LookAt>
+			<longitude>72.6400622620952</longitude>
+			<latitude>34.06854049001437</latitude>
+			<altitude>347.26130113154</altitude>
+			<heading>-10.00151634507556</heading>
+			<tilt>27.33838371046938</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>314.1843421405429</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.63958686658231,34.06790138237954,346.1091529603476</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E01DAC48943569A01F4">
+		<name>Basketball Court</name>
+		<description>SAFE ZONE. Open courts next to the Sports Complex. Serves the southern hostels and Gym. Est. usable area 1800 m2, capacity ~840 people.</description><LookAt>
+			<longitude>72.64006072557505</longitude>
+			<latitude>34.06835714636676</latitude>
+			<altitude>346.7843241579219</altitude>
+			<heading>-10.00090722294639</heading>
+			<tilt>27.33804248721873</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>231.879412046037</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#safe_zone</styleUrl>
+		<Point>
+			<coordinates>72.64049541468198,34.06797966605902,344.2628907322993</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E3BF7301043569AD021">
+		<name>J2 | Basketball Court</name>
+		<LookAt>
+			<longitude>72.64034007566073</longitude>
+			<latitude>34.0682402831723</latitude>
+			<altitude>346.242965077189</altitude>
+			<heading>-10.00080370072654</heading>
+			<tilt>27.31635631248098</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>26.68586509806119</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64049141154229,34.06799874052984,0 72.64035608743593,34.06822232601458,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="06C8016DFA43569BBC0C">
+		<name>J2</name>
+		<LookAt>
+			<longitude>72.64029631386825</longitude>
+			<latitude>34.06823016477757</latitude>
+			<altitude>345.9962803743182</altitude>
+			<heading>-10.00080484620672</heading>
+			<tilt>27.31636606051528</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>29.04801013681209</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64035664972941,34.06822127818747,345.877620086809</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B96AF7E2843569E639E">
+		<name>J1</name>
+		<LookAt>
+			<longitude>72.63994448003578</longitude>
+			<latitude>34.0683246809071</latitude>
+			<altitude>346.8220103205235</altitude>
+			<heading>-10.00089902187594</heading>
+			<tilt>27.31149507922781</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>217.5269849512916</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.63957144117903,34.06810988086322,346.2696192386471</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06180319504356A1B0D4">
+		<name>Sports Complex | J1</name>
+		<LookAt>
+			<longitude>72.63963878411957</longitude>
+			<latitude>34.06820275804444</latitude>
+			<altitude>346.2696219264791</altitude>
+			<heading>-10.00080386096634</heading>
+			<tilt>27.31078724185522</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>45.97230477811536</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.63957678883574,34.06793506338848,0 72.63956825700227,34.06811704650946,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="044C64FB4C4356A2C114">
+		<name>Gym</name>
+		<LookAt>
+			<longitude>72.63957141935603</longitude>
+			<latitude>34.06824425959671</latitude>
+			<altitude>346.4635491068609</altitude>
+			<heading>-10.0007763082634</heading>
+			<tilt>27.31131089459139</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>172.8968254193024</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.63939346680893,34.06810797311144,346.424142771417</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="079BC83AF94356A37E10">
+		<name>Gym | J1</name>
+		<LookAt>
+			<longitude>72.63946051119683</longitude>
+			<latitude>34.06814737086257</latitude>
+			<altitude>346.3631436332626</altitude>
+			<heading>-10.00075184040301</heading>
+			<tilt>27.30592334071954</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>28.08417835903583</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.63939227576829,34.06811266990852,0 72.63957134718972,34.06811518082026,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0EA54EBA254356A49476">
+		<name>J1 | J2</name>
+		<LookAt>
+			<longitude>72.64029845768576</longitude>
+			<latitude>34.06822535006447</latitude>
+			<altitude>345.9520466177032</altitude>
+			<heading>-10.00009731076407</heading>
+			<tilt>27.30481432593519</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>26.96420778597258</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.63956844858754,34.06811774345539,0 72.64035609102231,34.06822517201616,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="06179D118E4356A58B0C">
+		<name>J3</name>
+		<LookAt>
+			<longitude>72.64039750591394</longitude>
+			<latitude>34.06848488487689</latitude>
+			<altitude>347.0843773840714</altitude>
+			<heading>-9.999483973133605</heading>
+			<tilt>27.30575197983358</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>254.2652646116767</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64082427685835,34.06829344160454,345.8622522689593</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="057602A2B24356A5D118">
+		<name>J4</name>
+		<LookAt>
+			<longitude>72.64039750591394</longitude>
+			<latitude>34.06848488487689</latitude>
+			<altitude>347.0843773840714</altitude>
+			<heading>-9.999483973133605</heading>
+			<tilt>27.30575197983358</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>254.2652646116767</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64079005075153,34.0688719925039,348.1585643442713</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="081B4782D44356A668A6">
+		<name>Main Ground</name>
+		<description>SAFE ZONE. Main cricket/football ground. Largest open space on campus; takes overflow from all other zones. Est. usable area 12000 m2, capacity ~5600 people.</description><LookAt>
+			<longitude>72.64137635746685</longitude>
+			<latitude>34.06853974142297</latitude>
+			<altitude>343.9842038646765</altitude>
+			<heading>-9.99893564262765</heading>
+			<tilt>27.30576637280999</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>257.7542118209021</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#safe_zone</styleUrl>
+		<Point>
+			<coordinates>72.64161244639389,34.06833862082195,343.7970439420822</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09D21EE8454356A6C13F">
+		<name>Tennis Courts</name>
+		<description>SAFE ZONE. Open hard courts east of the Main Ground. Serves Administration Block and overflow from the academic core. Est. usable area 1800 m2, capacity ~840 people.</description><LookAt>
+			<longitude>72.64073515243307</longitude>
+			<latitude>34.06820475218108</latitude>
+			<altitude>346.1819208258971</altitude>
+			<heading>-9.999126054842311</heading>
+			<tilt>27.30623046488224</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>370.2571202332547</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#safe_zone</styleUrl>
+		<Point>
+			<coordinates>72.64267240436003,34.06808665576396,343.6163387602243</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="060DFCA8CE4356A9423C">
+		<name>Hostel 2</name>
+		<LookAt>
+			<longitude>72.63998751124591</longitude>
+			<latitude>34.06859702899827</latitude>
+			<altitude>347.296106789902</altitude>
+			<heading>-9.999544877062343</heading>
+			<tilt>27.30622529206732</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>369.0032121078912</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.63947740661344,34.06885156061443,347.9235621714392</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0DE7DEEDBA4356A99A71">
+		<name>J6</name>
+		<LookAt>
+			<longitude>72.63998751124591</longitude>
+			<latitude>34.0685970288292</latitude>
+			<altitude>347.296106789902</altitude>
+			<heading>-9.999544877119249</heading>
+			<tilt>27.30622529190074</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>369.0031657526924</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.63948312268785,34.06878373071352,347.6945622923465</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D4C2B97744356A9BDEC">
+		<name>J5</name>
+		<LookAt>
+			<longitude>72.63998751124591</longitude>
+			<latitude>34.0685970288292</latitude>
+			<altitude>347.296106789902</altitude>
+			<heading>-9.999544877119249</heading>
+			<tilt>27.30622529190074</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>369.0031657526924</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64032615639458,34.06884523346398,347.6888358918258</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0FBC150A2E4356AA4E58">
+		<name>J2 | J3</name>
+		<LookAt>
+			<longitude>72.64053275397865</longitude>
+			<latitude>34.06833709269286</latitude>
+			<altitude>347.114649184854</altitude>
+			<heading>-9.999342556937878</heading>
+			<tilt>27.30505509278963</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>85.32949092295894</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64035364413041,34.06822775889164,0 72.64082419218802,34.06829797692964,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="09B57721F94356AAEBB4">
+		<name>Hostel 1 | J5</name>
+		<LookAt>
+			<longitude>72.64042669179244</longitude>
+			<latitude>34.06879435149165</latitude>
+			<altitude>348.084015682537</altitude>
+			<heading>-9.99934122768555</heading>
+			<tilt>27.30523105417592</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>127.9851739430888</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64034426770118,34.06891669800356,0 72.64031732470443,34.06886904984504,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="02C7265CD24356AB5A4E">
+		<name>J4 | J5</name>
+		<LookAt>
+			<longitude>72.64042669179244</longitude>
+			<latitude>34.06879435149165</latitude>
+			<altitude>348.084015682537</altitude>
+			<heading>-9.99934122768555</heading>
+			<tilt>27.30523105417592</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>127.9851739430888</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64078953316964,34.06887509796606,0 72.64032043122106,34.06885270121322,0 72.64031898769014,34.06887023245573,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="02DF49C78E4356ABFC1C">
+		<name>J3 | J4</name>
+		<LookAt>
+			<longitude>72.63999749085271</longitude>
+			<latitude>34.06865817164912</latitude>
+			<altitude>347.2669727031181</altitude>
+			<heading>-9.999436034170095</heading>
+			<tilt>27.30578880378405</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>263.1919779394958</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64078986794971,34.06887444968838,0 72.64082289235378,34.06829821938246,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="04832A875B4356AC6816">
+		<name>Hostel 9 | J5</name>
+		<LookAt>
+			<longitude>72.63965981917153</longitude>
+			<latitude>34.06878270658518</latitude>
+			<altitude>347.6493245555192</altitude>
+			<heading>-9.999625194327495</heading>
+			<tilt>27.30578702871034</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>262.7616858073816</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64031977617704,34.06885130245054,0 72.64032185676095,34.06872560033279,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0B65DFA2674356AD6310">
+		<name>J6 | J5</name>
+		<LookAt>
+			<longitude>72.64027024180318</longitude>
+			<latitude>34.06884924097782</latitude>
+			<altitude>347.8149858244978</altitude>
+			<heading>-9.999432238645667</heading>
+			<tilt>27.27650531373557</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>28.03612829836311</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.63948377923609,34.06878341597219,0 72.64032087432639,34.06885160444359,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0716D61E2B4356AE3FAF">
+		<name>Hostel 2 | J6</name>
+		<LookAt>
+			<longitude>72.63946299212679</longitude>
+			<latitude>34.06879809632867</latitude>
+			<altitude>347.8118226112637</altitude>
+			<heading>-9.999566110245675</heading>
+			<tilt>27.26141909820503</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>27.77196740405998</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.63947852580435,34.06885142741616,0 72.63948282329082,34.06878514741141,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="07DC11B2A64356AEC609">
+		<name>Hostel 10 | J6</name>
+		<LookAt>
+			<longitude>72.63948622978802</longitude>
+			<latitude>34.06876515468694</latitude>
+			<altitude>347.6243587769246</altitude>
+			<heading>-9.998995619545168</heading>
+			<tilt>27.22808088172773</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>27.90475476799202</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.63946885991159,34.06866195760276,0 72.63948327752345,34.06878298928898,0 72.6394833228665,34.06878577981822,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="021A34714E4356AFB554">
+		<name>J3 | Main Ground</name>
+		<LookAt>
+			<longitude>72.64147888832882</longitude>
+			<latitude>34.06841541840015</latitude>
+			<altitude>343.7970393062794</altitude>
+			<heading>-9.997577566750854</heading>
+			<tilt>27.22874137157071</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>188.433848028526</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64082211295766,34.06829909234047,0 72.64161227914582,34.06833928462157,0 72.64161169604969,34.06837676274206,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0FB4B8BE454356B65538">
+		<name>Hostel 3</name>
+		<LookAt>
+			<longitude>72.64008551491357</longitude>
+			<latitude>34.06967119237263</latitude>
+			<altitude>350.2626873087606</altitude>
+			<heading>-11.07245244283582</heading>
+			<tilt>0.1410169436428546</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>311.8069462414133</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64023966031364,34.06991168841623,350.7152388018616</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08C5C7445D4356B69524">
+		<name>Hostel 4</name>
+		<LookAt>
+			<longitude>72.64008551491357</longitude>
+			<latitude>34.06967119237263</latitude>
+			<altitude>350.2626873087606</altitude>
+			<heading>-11.07245244283582</heading>
+			<tilt>0.1410169436428546</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>311.8069462414133</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.63937752600397,34.069873017917,350.3896111587906</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="01DFC128E04356BD2F34">
+		<name>J7</name>
+		<LookAt>
+			<longitude>72.64060323981029</longitude>
+			<latitude>34.06919282561722</latitude>
+			<altitude>348.4872022502063</altitude>
+			<heading>-11.07161322755336</heading>
+			<tilt>0.1301239800080897</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>213.4450852176452</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64071632393967,34.06956619389874,348.6033008032727</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="091537750B4356BD50A8">
+		<name>J8</name>
+		<LookAt>
+			<longitude>72.64060323981029</longitude>
+			<latitude>34.06919282561722</latitude>
+			<altitude>348.4872022502063</altitude>
+			<heading>-11.07161322755336</heading>
+			<tilt>0.1301239800080897</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>213.4450852176452</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.6415162480734,34.06893666082805,346.8856124074871</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F43A599254356BE85B4">
+		<name>Hostel 8</name>
+		<LookAt>
+			<longitude>72.64103313972448</longitude>
+			<latitude>34.06978011409197</latitude>
+			<altitude>349.767770052742</altitude>
+			<heading>-11.07144514267078</heading>
+			<tilt>0.1301266649204531</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>345.9486162679241</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64112311755618,34.07013648383207,352.7799448648981</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="009B11D38F4356E3877C">
+		<name>J4 | J8</name>
+		<LookAt>
+			<longitude>72.64147911812034</longitude>
+			<latitude>34.06892958355284</latitude>
+			<altitude>346.9307351093507</altitude>
+			<heading>-11.07114419755746</heading>
+			<tilt>0.1301201067204196</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.59236044626687</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64078938664311,34.06887570790956,0 72.64151569972333,34.06893696308467,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="068CA4CE034356E44FD0">
+		<name>J4 | J7</name>
+		<LookAt>
+			<longitude>72.64077089315013</longitude>
+			<latitude>34.0688962778213</latitude>
+			<altitude>348.3255938611809</altitude>
+			<heading>-11.07153128467482</heading>
+			<tilt>0.128318114923681</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99946876304421</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64071552838406,34.06956851818362,0 72.64078981632466,34.06887248647058,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0EA3B6C5434356E571A0">
+		<name>Student Mosque</name>
+		<LookAt>
+			<longitude>72.64097118006757</longitude>
+			<latitude>34.06964607787944</latitude>
+			<altitude>349.3004491437223</altitude>
+			<heading>-11.071333863055</heading>
+			<tilt>0.1283197121046269</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>103.9782105454288</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64101636014806,34.06960736121226,349.0729263626816</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="071EEFAF064356E86E74">
+		<name>Student Mosque | J7</name>
+		<LookAt>
+			<longitude>72.64055553703854</longitude>
+			<latitude>34.06955354875969</latitude>
+			<altitude>349.7226199618707</altitude>
+			<heading>-10.71347151921773</heading>
+			<tilt>0.3820765964680778</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>73.87572393694427</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64101476856413,34.06961056113702,0 72.64071569031697,34.0695676502987,0 72.64071584259318,34.06957010735842,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0714B9940E4356E8F4AC">
+		<name>J9</name>
+		<LookAt>
+			<longitude>72.64040643835945</longitude>
+			<latitude>34.06975963244647</latitude>
+			<altitude>350.5793354965863</altitude>
+			<heading>-10.71331239360531</heading>
+			<tilt>0.3820833582739595</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>186.6714001956097</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64068668429169,34.0700064530773,351.4731842007713</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0577FAA2694356E96FE8">
+		<name>Mess Entrance 2</name>
+		<LookAt>
+			<longitude>72.64097825634332</longitude>
+			<latitude>34.06993444111715</latitude>
+			<altitude>351.0906177603547</altitude>
+			<heading>-10.71299205765297</heading>
+			<tilt>0.3820833268373932</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>186.1601139425329</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64116571687894,34.06999153554496,350.1761507948383</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07F8FAE9A44356EA1F7C">
+		<name>Mess Entrance 3</name>
+		<LookAt>
+			<longitude>72.64078678580324</longitude>
+			<latitude>34.06992268539327</latitude>
+			<altitude>351.2163203854471</altitude>
+			<heading>-10.71309931559333</heading>
+			<tilt>0.3820833183028935</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>186.0344102324052</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64083764507035,34.06993348812041,351.2051976402674</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03B8CCB6AF4356EAA5A8">
+		<name>Mess Entrance 4</name>
+		<LookAt>
+			<longitude>72.64078678580324</longitude>
+			<latitude>34.06992268539327</latitude>
+			<altitude>351.2163203854471</altitude>
+			<heading>-10.71309931559333</heading>
+			<tilt>0.3820833183028935</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>186.0344102324052</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64077822306336,34.06973760882435,350.1835266188056</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E29012B784356ECBD0C">
+		<name>Mess Entrance 1</name>
+		<LookAt>
+			<longitude>72.64153413128206</longitude>
+			<latitude>34.06987795570535</latitude>
+			<altitude>348.4913840880929</altitude>
+			<heading>-10.71295589353347</heading>
+			<tilt>0.3820789343416525</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>112.9945400611723</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64170955889369,34.06982193241641,348.5241418448474</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0989D09B2A4356ED4317">
+		<name>Hostel 5</name>
+		<LookAt>
+			<longitude>72.64012270183005</longitude>
+			<latitude>34.0700894708733</latitude>
+			<altitude>351.7440474898182</altitude>
+			<heading>-10.71376014716131</heading>
+			<tilt>0.3820756003394845</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>57.43308878233621</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64022333405987,34.07007272997549,351.3807663214988</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06AC8286234356ED9D53">
+		<name>Hostel 6</name>
+		<LookAt>
+			<longitude>72.63938185266298</longitude>
+			<latitude>34.07010563731778</latitude>
+			<altitude>351.6867009370476</altitude>
+			<heading>-10.71411926070741</heading>
+			<tilt>0.3820815168571799</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>156.1100434750006</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.63936908586209,34.07001556851957,351.3069862156049</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="006578AEAC4356EDF7E1">
+		<name>J10</name>
+		<LookAt>
+			<longitude>72.641131348586</longitude>
+			<latitude>34.07001311600947</latitude>
+			<altitude>351.3636893410152</altitude>
+			<heading>-10.71315044468102</heading>
+			<tilt>0.3820758705556777</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>61.98009919673497</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64112939852443,34.07005535634427,351.7673343141808</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08B421AE0E4356EE3D2B">
+		<name>J11</name>
+		<LookAt>
+			<longitude>72.64001177558744</longitude>
+			<latitude>34.06996392949245</latitude>
+			<altitude>351.2443553031572</altitude>
+			<heading>-10.71381275585921</heading>
+			<tilt>0.3820811773250378</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>150.4841100160047</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64022867280023,34.06999746639801,351.2148201338448</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0FC99CF48D4356EE65D6">
+		<name>J12</name>
+		<LookAt>
+			<longitude>72.63954691588529</longitude>
+			<latitude>34.06995711069546</latitude>
+			<altitude>351.3315421196311</altitude>
+			<heading>-10.71407317338448</heading>
+			<tilt>0.382081171715149</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>150.3969274760129</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.63937225190875,34.06995674902879,351.22026213911</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0608270E944356EF6859">
+		<name>Hostel 11</name>
+		<LookAt>
+			<longitude>72.64047113653125</longitude>
+			<latitude>34.07087083034885</latitude>
+			<altitude>359.5724730557035</altitude>
+			<heading>-10.71377458581312</heading>
+			<tilt>0.3820879124193298</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>262.8781068889657</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64082607158917,34.07083122287683,359.5125555336655</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D8F1A4D604356EF88F7">
+		<name>Hostel 12</name>
+		<LookAt>
+			<longitude>72.64047113653125</longitude>
+			<latitude>34.07087083034885</latitude>
+			<altitude>359.5724730557035</altitude>
+			<heading>-10.71377458581312</heading>
+			<tilt>0.3820879124193298</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>262.8781068889657</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64116560590108,34.07102635314696,361.7897539535361</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08FD4599E24356EFE888">
+		<name>HVAC Plant</name>
+		<LookAt>
+			<longitude>72.64184666195388</longitude>
+			<latitude>34.07025998262225</latitude>
+			<altitude>352.688590327314</altitude>
+			<heading>-10.71303314587776</heading>
+			<tilt>0.382081879297853</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>162.2993896080334</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64201645217952,34.07044014863799,353.8576070263045</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D2DCA9F6E4356F51600">
+		<name>J74</name>
+		<LookAt>
+			<longitude>72.64057242255761</longitude>
+			<latitude>34.0698931346629</latitude>
+			<altitude>351.0675685771179</altitude>
+			<heading>-10.71363021298203</heading>
+			<tilt>0.3765850936447503</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>171.0238783814384</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64070722255826,34.06973927129773,350.3221982141655</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="002DB023A84356F592F1">
+		<name>J7 | J74</name>
+		<LookAt>
+			<longitude>72.64070448090509</longitude>
+			<latitude>34.06961626161443</latitude>
+			<altitude>349.7562987749778</altitude>
+			<heading>-10.71362508286334</heading>
+			<tilt>0.3765764438094048</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99577193594633</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64070591754482,34.0697424475335,0 72.64071587073411,34.06956720487082,0 72.640715470437,34.06956976780354,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="081EB35DFA4356F5F748">
+		<name>Mess Entrance 4 | J74</name>
+		<LookAt>
+			<longitude>72.640715144251</longitude>
+			<latitude>34.06974000833305</latitude>
+			<altitude>350.3158051266355</altitude>
+			<heading>-10.71364360063313</heading>
+			<tilt>0.3765764981645014</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99403071879443</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64077816652909,34.06973804318952,0 72.64070581743921,34.06974227032806,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0AEFC716154356F6A111">
+		<name>J9 | J74</name>
+		<LookAt>
+			<longitude>72.64069955133151</longitude>
+			<latitude>34.06978048667832</latitude>
+			<altitude>350.5078671468607</altitude>
+			<heading>-10.71366113909022</heading>
+			<tilt>0.3252535501266328</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99589072114304</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64068648354605,34.07000676399231,0 72.64070584481621,34.06974160539832,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="06E62FBB7C4356F82C77">
+		<name>J9 | J11</name>
+		<LookAt>
+			<longitude>72.64028809823365</longitude>
+			<latitude>34.06996791372401</latitude>
+			<altitude>351.2147936983101</altitude>
+			<heading>-10.71396604121019</heading>
+			<tilt>0.3252599330076636</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>150.1221570356029</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64022672351592,34.06999988651467,0 72.64068535035143,34.07000780978466,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="00215C5C544356F941F6">
+		<name>Hostel 5 | J11</name>
+		<LookAt>
+			<longitude>72.64021321115389</longitude>
+			<latitude>34.07000995226551</latitude>
+			<altitude>351.2148157314589</altitude>
+			<heading>-10.71435259831643</heading>
+			<tilt>0.3244545487610474</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.00039876421852</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64022352208538,34.07007350344068,0 72.64022855039539,34.06999828246082,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="07213F7E174356F9ACF9">
+		<name>Hostel 3 | J11</name>
+		<LookAt>
+			<longitude>72.64022189195427</longitude>
+			<latitude>34.06995959334798</latitude>
+			<altitude>351.1750398445846</altitude>
+			<heading>-10.71434044684905</heading>
+			<tilt>0.3244521791748824</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99726978830495</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64022833698291,34.06999809017191,0 72.64023931427867,34.06991308441921,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="000B61BEE04356FA2607">
+		<name>Hostel 6 | J12</name>
+		<LookAt>
+			<longitude>72.6393309671963</longitude>
+			<latitude>34.06999695895965</latitude>
+			<altitude>351.2628049410308</altitude>
+			<heading>-10.71460212235678</heading>
+			<tilt>0.3244521777673507</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.9982780138771</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.63936838248972,34.07001626968329,0 72.63937193987449,34.06995762223895,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="04E83FCDAD4356FA8E7C">
+		<name>Hostel 4 | J12</name>
+		<LookAt>
+			<longitude>72.63935898298804</longitude>
+			<latitude>34.06992243840651</latitude>
+			<altitude>351.214793324843</altitude>
+			<heading>-10.71459806142293</heading>
+			<tilt>0.3244519261897727</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.00039876421852</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.639372182042,34.0699573270833,0 72.63937712949898,34.06987352348754,0 72.63937677136228,34.06987589652447,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0CDFDA42D7435715398C">
+		<name>J12 | J11</name>
+		<LookAt>
+			<longitude>72.6401001834187</longitude>
+			<latitude>34.06999846848824</latitude>
+			<altitude>351.3928172655907</altitude>
+			<heading>-10.71420720574676</heading>
+			<tilt>0.2468530629785513</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99606745033817</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.63937197867526,34.06995778242221,0 72.64022846293246,34.06999797533886,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0B5CC870704357166DDB">
+		<name>Mess Entrance 2 | J10</name>
+		<LookAt>
+			<longitude>72.6411027688733</longitude>
+			<latitude>34.07003178494261</latitude>
+			<altitude>351.612872130468</altitude>
+			<heading>-10.71428191321383</heading>
+			<tilt>0.246017751516614</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99332090481403</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64112926960503,34.07005642149446,0 72.64116516491859,34.06999218168192,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0791512853435717018C">
+		<name>Hostel 8 | J10</name>
+		<LookAt>
+			<longitude>72.64110467583237</longitude>
+			<latitude>34.07005252211579</latitude>
+			<altitude>351.7734152284195</altitude>
+			<heading>349.2857233271295</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.82560821742391</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64112266767552,34.07013718801091,0 72.64112924477259,34.07005629427767,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0D77AA1BE04357177D49">
+		<name>J13 | J10</name>
+		<LookAt>
+			<longitude>72.64099393562954</longitude>
+			<latitude>34.07007478858196</latitude>
+			<altitude>351.9303943503188</altitude>
+			<heading>349.2855868358295</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.00000184782948</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64083988745573,34.07002458938295,0 72.64112901726101,34.0700563779619,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0187D66199435719AF88">
+		<name>J13</name>
+		<LookAt>
+			<longitude>72.64074031474026</longitude>
+			<latitude>34.07008509534967</latitude>
+			<altitude>351.5309111298619</altitude>
+			<heading>349.2854554409042</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>86.64127351392381</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64084022086001,34.07002357840539,351.6413320085571</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0658BA25B943571A0850">
+		<name>J9 | J13</name>
+		<LookAt>
+			<longitude>72.6407551496638</longitude>
+			<latitude>34.07000645512757</latitude>
+			<altitude>351.5381210410358</altitude>
+			<heading>349.2854068163427</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.20737182930134</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64068637125277,34.0700075954766,0 72.6408403569301,34.07002431827556,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="087A8A20E643571AF5FC">
+		<name>Mess Entrance 3 | J13</name>
+		<LookAt>
+			<longitude>72.64078692142236</longitude>
+			<latitude>34.07004081503226</latitude>
+			<altitude>351.677243224545</altitude>
+			<heading>349.2855025007876</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.0011346529982</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64083721775424,34.06993431450144,0 72.64084047803921,34.07002459951546,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0F0747455A43571CBBB9">
+		<name>J13 | J14</name>
+		<LookAt>
+			<longitude>72.64085978764491</longitude>
+			<latitude>34.07006685694417</latitude>
+			<altitude>351.8421395054264</altitude>
+			<heading>349.285755163429</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.00045960541684</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.6408888346684,34.07068669420133,0 72.6408888853001,34.07068679557574,0 72.64059610254323,34.0706194209781,0 72.64067247082113,34.07042105189915,0 72.64081133605842,34.07015756911692,0 72.64083993709535,34.0700248608069,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="053E52DAFF43571DA6A8">
+		<name>J14</name>
+		<LookAt>
+			<longitude>72.6408613182295</longitude>
+			<latitude>34.07071056451945</latitude>
+			<altitude>358.3079316096521</altitude>
+			<heading>349.2858625617375</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.00107091459995</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64088962034769,34.0706865081777,358.0794934803652</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="071466122443571E0DA0">
+		<name>J14 | Hostel 11</name>
+		<LookAt>
+			<longitude>72.64088539508235</longitude>
+			<latitude>34.07070477831206</latitude>
+			<altitude>358.2529877664538</altitude>
+			<heading>349.2858281521263</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.00289904774945</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64082582214456,34.07083191591661,0 72.64088904215676,34.07068719175935,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0E533634C943571F4931">
+		<name>J15</name>
+		<LookAt>
+			<longitude>72.64093314293734</longitude>
+			<latitude>34.0708503278825</latitude>
+			<altitude>359.858962222761</altitude>
+			<heading>349.2866843865925</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>177.7180905725254</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.6414127444753,34.07079391370364,359.6974317469108</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="019E36D40743571FB54C">
+		<name>J14 | J15</name>
+		<LookAt>
+			<longitude>72.64129057554783</longitude>
+			<latitude>34.07077636740868</latitude>
+			<altitude>359.4352389878506</altitude>
+			<heading>349.2869097063151</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.9989733418579</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64088908792922,34.07068755258871,0 72.64141286323046,34.07079470359848,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0FBEB67BAE4357202C74">
+		<name>Hostel 12 | J15</name>
+		<LookAt>
+			<longitude>72.64136711755813</longitude>
+			<latitude>34.07081967286791</latitude>
+			<altitude>359.9748210438513</altitude>
+			<heading>349.2869942398737</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>26.6180909003333</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64116514204404,34.07102688078999,0 72.64141255383065,34.07079463054396,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="019E14540A435720DBE8">
+		<name>J16</name>
+		<LookAt>
+			<longitude>72.64153674897177</longitude>
+			<latitude>34.07056852878259</latitude>
+			<altitude>356.5932040658911</altitude>
+			<heading>349.2871637595432</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>199.4402294028987</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64210933389134,34.07055238018238,354.9781622353553</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02CABD4EBE4357216D24">
+		<name>J15 | J16</name>
+		<LookAt>
+			<longitude>72.64210162735455</longitude>
+			<latitude>34.07052878201168</latitude>
+			<altitude>354.56765316889</altitude>
+			<heading>349.2871942475208</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.00105642860035</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64141103662486,34.07079680183788,0 72.64172261412899,34.07058487217883,0 72.64210901329594,34.07055261527965,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0FC06381CA435721D6AF">
+		<name>HVAC Plant | J16</name>
+		<LookAt>
+			<longitude>72.64212591053409</longitude>
+			<latitude>34.07056249403552</latitude>
+			<altitude>355.1911537607793</altitude>
+			<heading>349.2871452696682</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99329193281483</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D1C66326438F767774</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64201631028325,34.07044054873666,0 72.64210921424529,34.07055289832624,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="07E941266A435727A578">
+		<name>J17</name>
+		<LookAt>
+			<longitude>72.64152250754086</longitude>
+			<latitude>34.06997476195325</latitude>
+			<altitude>349.6671817726189</altitude>
+			<heading>349.2389097954144</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>243.7666696728775</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.6419311792866,34.07005165947248,350.7681913265591</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0DF252BB9143572824BC">
+		<name>J18</name>
+		<LookAt>
+			<longitude>72.6421927255939</longitude>
+			<latitude>34.07021075726789</latitude>
+			<altitude>351.9326307524108</altitude>
+			<heading>349.2392827803676</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>241.5012215786556</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.6420178399211,34.06992741482935,349.8830329206575</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EADB04BEC43572857A9">
+		<name>J20</name>
+		<LookAt>
+			<longitude>72.64300895985141</longitude>
+			<latitude>34.06979572040251</latitude>
+			<altitude>348.2191907607683</altitude>
+			<heading>349.2397360923865</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>245.2146670152798</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64317809362286,34.06980516847222,348.1241399874093</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CC8D5324C4357287D34">
+		<name>J22</name>
+		<LookAt>
+			<longitude>72.64354950133198</longitude>
+			<latitude>34.06955686572272</latitude>
+			<altitude>345.3180232118003</altitude>
+			<heading>349.240036967198</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>248.115807127142</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.6436371926102,34.06947751359597,344.6636229203635</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0078414989435728BDB8">
+		<name>FCSE / FEE</name>
+		<LookAt>
+			<longitude>72.64360089351557</longitude>
+			<latitude>34.06946041340767</latitude>
+			<altitude>344.3787083390231</altitude>
+			<heading>349.240065023725</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>249.0551488739948</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.6435055900631,34.06933223133926,343.9326317326666</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A76D706F3435728CCF6">
+		<name>J64</name>
+		<LookAt>
+			<longitude>72.64380510510041</longitude>
+			<latitude>34.06935798481741</latitude>
+			<altitude>344.9603742241742</altitude>
+			<heading>349.2401788149621</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>248.4734838404621</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64410369526283,34.06927826834329,344.1944463123558</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05BCB849D6435728E3AB">
+		<name>FME</name>
+		<LookAt>
+			<longitude>72.6442157676053</longitude>
+			<latitude>34.06940142011508</latitude>
+			<altitude>344.7896973263722</altitude>
+			<heading>349.2404080755255</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>248.644140504548</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64461275673516,34.06949957104238,344.2141424195676</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07EA36A46843572914E3">
+		<name>J69</name>
+		<LookAt>
+			<longitude>72.64396769081709</longitude>
+			<latitude>34.06991258843271</latitude>
+			<altitude>347.5383487880629</altitude>
+			<heading>349.240266825</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>245.895508996473</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64419813955755,34.07023749952783,348.9033149483457</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E96D66E57435729369C">
+		<name>J21</name>
+		<LookAt>
+			<longitude>72.64330644545829</longitude>
+			<latitude>34.07019203891161</latitude>
+			<altitude>350.5966515003072</altitude>
+			<heading>349.2398939551438</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>242.8372015833521</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64325167893551,34.07002211236529,350.1987892306686</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C92C6C1624357294810">
+		<name>Central Library</name>
+		<LookAt>
+			<longitude>72.64347436394418</longitude>
+			<latitude>34.07070959619629</latitude>
+			<altitude>352.1377887373048</altitude>
+			<heading>349.2399868652607</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>241.2960766467222</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64364121967904,34.07103937004787,354.3632331141133</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="01C1BD37CE4357295589">
+		<name>J23</name>
+		<LookAt>
+			<longitude>72.64347436394418</longitude>
+			<latitude>34.07070959619629</latitude>
+			<altitude>352.1377887373048</altitude>
+			<heading>349.2399868652607</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>241.2960766467222</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64376670088465,34.07052185142872,351.2148014293637</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0935BCD3654357296EAB">
+		<name>FMCE</name>
+		<LookAt>
+			<longitude>72.6450705278645</longitude>
+			<latitude>34.07006592126346</latitude>
+			<altitude>348.1300439277186</altitude>
+			<heading>349.2408784979093</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>245.3038312400167</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64524214248586,34.07009367863147,348.8547211887807</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0102D81814435729CB4E">
+		<name>J62</name>
+		<LookAt>
+			<longitude>72.64462322752095</longitude>
+			<latitude>34.0698888356095</latitude>
+			<altitude>346.2157233782995</altitude>
+			<heading>349.2406272596079</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>247.2181155263388</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64472940678466,34.0699948870446,346.8402672903584</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="091AC4F1F5435729EA6C">
+		<name>J75</name>
+		<LookAt>
+			<longitude>72.64436295438745</longitude>
+			<latitude>34.06994711986805</latitude>
+			<altitude>346.9294780061004</altitude>
+			<heading>349.2404805480542</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>246.5043845316541</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64457471547674,34.07002461951938,347.5485868135489</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="042F58626643572A8A13">
+		<name>J34</name>
+		<LookAt>
+			<longitude>72.6456217915342</longitude>
+			<latitude>34.06977631402105</latitude>
+			<altitude>347.3287665384008</altitude>
+			<heading>349.2411418505796</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>210.0144760260083</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64591329022608,34.06946101859056,345.8723791200569</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0FAA7284CE43572BC4F3">
+		<name>J19</name>
+		<LookAt>
+			<longitude>72.64222129607519</longitude>
+			<latitude>34.07015513885252</latitude>
+			<altitude>351.5143420463489</altitude>
+			<heading>349.239719123764</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>121.4824319003128</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64253918811984,34.07011651373632,351.1373836640412</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0493B139F543572D5380">
+		<name>J24</name>
+		<LookAt>
+			<longitude>72.64213827254659</longitude>
+			<latitude>34.06852010977687</latitude>
+			<altitude>343.6448464817222</altitude>
+			<heading>349.2407515597515</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>346.2917838040448</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64299299325664,34.06847529527783,343.4796215483102</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="043CEFAEC243572D7421">
+		<name>J25</name>
+		<LookAt>
+			<longitude>72.64362770350812</longitude>
+			<latitude>34.06829304117984</latitude>
+			<altitude>343.9455568573216</altitude>
+			<heading>349.2415850579765</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>345.9910776299512</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.6437005466131,34.06850788706203,343.801374473662</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02586E1CC943572D886E">
+		<name>Campus Main Gate</name>
+		<LookAt>
+			<longitude>72.64362770350812</longitude>
+			<latitude>34.06829304117984</latitude>
+			<altitude>343.9455568573216</altitude>
+			<heading>349.2415850579765</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>345.9910776299512</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64439741873936,34.06816369183743,342.7612431125115</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04FD20AF4543572D99AC">
+		<name>J26</name>
+		<LookAt>
+			<longitude>72.64396586185667</longitude>
+			<latitude>34.06853805473153</latitude>
+			<altitude>343.6096671354979</altitude>
+			<heading>349.2417738110727</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>346.3269905774723</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64427436815009,34.06862107552951,343.8819362724155</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07C031FF7643572DC1C7">
+		<name>J27</name>
+		<LookAt>
+			<longitude>72.64472381837376</longitude>
+			<latitude>34.06880532231403</latitude>
+			<altitude>343.7214039272065</altitude>
+			<heading>349.2421947840697</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>346.2152513709589</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64510013910498,34.06875370365543,343.1793095461877</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C3E03034E43572DE568">
+		<name>J29</name>
+		<LookAt>
+			<longitude>72.6457247551637</longitude>
+			<latitude>34.06902185425773</latitude>
+			<altitude>344.1579495196391</altitude>
+			<heading>349.2427546389958</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>345.7786549318189</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64553599200859,34.06892361123212,343.5999146753429</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="066125251743572DF419">
+		<name>Parents Lodge</name>
+		<LookAt>
+			<longitude>72.6457247551637</longitude>
+			<latitude>34.06902185425773</latitude>
+			<altitude>344.1579495196391</altitude>
+			<heading>349.2427546389958</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>345.7786549318189</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64601653409268,34.06878366491249,343.0183362338532</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07BFA13CD243572E15B0">
+		<name>HBL Branch</name>
+		<LookAt>
+			<longitude>72.64623274913257</longitude>
+			<latitude>34.06982029881044</latitude>
+			<altitude>349.4536382400727</altitude>
+			<heading>349.2430373407451</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>340.4829674973007</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.6461579731285,34.06939733502722,346.2583233306009</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0473D4EDC643572E267C">
+		<name>J35</name>
+		<LookAt>
+			<longitude>72.64623274913257</longitude>
+			<latitude>34.06982029881044</latitude>
+			<altitude>349.4536382400727</altitude>
+			<heading>349.2430373407451</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>340.4829674973007</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64632172926203,34.07009562636409,350.6584311282761</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0546AD277B43572E3ABC">
+		<name>J36</name>
+		<LookAt>
+			<longitude>72.64586670558336</longitude>
+			<latitude>34.07062466837299</latitude>
+			<altitude>353.0716959072111</altitude>
+			<heading>349.2428306255534</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>336.864897882042</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.6461306586847,34.0706939000863,353.0400250969681</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D7421309843572EC2EC">
+		<name>Girls Hostel 13</name>
+		<LookAt>
+			<longitude>72.64571750103784</longitude>
+			<latitude>34.07206248117787</latitude>
+			<altitude>359.507031664112</altitude>
+			<heading>349.2427416185464</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>330.4296142422027</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64564963907661,34.07236149664861,358.5310878690432</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="020057F21C4357341DA9">
+		<name>J33</name>
+		<LookAt>
+			<longitude>72.64614476436206</longitude>
+			<latitude>34.06916537087261</latitude>
+			<altitude>344.7420342823791</altitude>
+			<heading>349.2430669710395</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>284.5617013716037</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.646652931302,34.06882692995025,343.5746773592322</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="068C7AFF2D4357343246">
+		<name>J32</name>
+		<LookAt>
+			<longitude>72.64606504048426</longitude>
+			<latitude>34.06937689546609</latitude>
+			<altitude>345.8152222263678</altitude>
+			<heading>349.2430210599201</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>283.4885089884483</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64650227146112,34.06928775176629,345.7937516209859</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08BCDB380C4357344F1F">
+		<name>J30</name>
+		<LookAt>
+			<longitude>72.64606504048426</longitude>
+			<latitude>34.06937689546609</latitude>
+			<altitude>345.8152222263678</altitude>
+			<heading>349.2430210599201</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>283.4885089884483</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64568966769083,34.06915418003072,344.9064959507356</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F532D03E943573491C6">
+		<name>J41</name>
+		<LookAt>
+			<longitude>72.6469861336991</longitude>
+			<latitude>34.07054588906673</latitude>
+			<altitude>350.5741706280155</altitude>
+			<heading>349.243423209418</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>230.0616161058497</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64709266786198,34.07075935356266,350.7064468115781</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="051CD84556435734BA03">
+		<name>J40</name>
+		<LookAt>
+			<longitude>72.64660877795536</longitude>
+			<latitude>34.07085264750787</latitude>
+			<altitude>353.9533380333459</altitude>
+			<heading>-8.133260532947713</heading>
+			<tilt>1.627429457719644</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>292.4037725821836</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64679959224901,34.07104732544991,354.2189491176738</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05A6ADB103435734E9FC">
+		<name>GIKI Medical Center</name>
+		<LookAt>
+			<longitude>72.64688112342488</longitude>
+			<latitude>34.07135129958962</latitude>
+			<altitude>354.9256017493392</altitude>
+			<heading>-8.133107952760904</heading>
+			<tilt>1.627429209155728</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>291.4311246250509</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.6466839266195,34.07132521888077,355.3038464473865</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0AF4441AA94357388071">
+		<name>Campus General Store</name>
+		<LookAt>
+			<longitude>72.64726558872084</longitude>
+			<latitude>34.07037634577264</latitude>
+			<altitude>349.4564747317713</altitude>
+			<heading>-8.134141178660956</heading>
+			<tilt>1.627374269094015</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>76.30627766020554</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64726901224253,34.07030659381849,349.5710241104499</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="050561C58E4357388A13">
+		<name>J42</name>
+		<LookAt>
+			<longitude>72.64726558872084</longitude>
+			<latitude>34.07037634577264</latitude>
+			<altitude>349.4564747317713</altitude>
+			<heading>-8.134141178660956</heading>
+			<tilt>1.627374269094015</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>76.30627766020554</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64709335739924,34.07039318037129,350.0230911260846</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08473668EA435738A7A9">
+		<name>J39</name>
+		<LookAt>
+			<longitude>72.64690407374805</longitude>
+			<latitude>34.07035916394187</latitude>
+			<altitude>350.7355101631128</altitude>
+			<heading>-8.134451770331548</heading>
+			<tilt>1.627408426770869</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>210.0579572024071</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.6466213191605,34.07042815864997,351.9698104397634</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02AB08E1784357390676">
+		<name>J43</name>
+		<LookAt>
+			<longitude>72.64694519521053</longitude>
+			<latitude>34.07023345919094</latitude>
+			<altitude>350.0281434551313</altitude>
+			<heading>-8.134476911393257</heading>
+			<tilt>1.627400738539656</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>179.9542190035572</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64708431069361,34.0702645604615,349.3045989369935</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F2BD7AEA943573E28E0">
+		<name>Administration Block</name>
+		<LookAt>
+			<longitude>72.64349324345119</longitude>
+			<latitude>34.06850752966394</latitude>
+			<altitude>343.6365165339961</altitude>
+			<heading>-13.35341052936833</heading>
+			<tilt>15.36396893544749</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>324.1751158773695</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_05B4C97604438F767777</styleUrl>
+		<Point>
+			<coordinates>72.64377048471867,34.06826119894013,344.2055284571264</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0BDA843BF4435744EA06">
+		<name>GIKI Cafe</name>
+		<LookAt>
+			<longitude>72.64411485296166</longitude>
+			<latitude>34.06979243627567</latitude>
+			<altitude>346.0790474840212</altitude>
+			<heading>-13.35309207437717</heading>
+			<tilt>15.36381973425275</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>261.5515138120099</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.6436994248775,34.06970614601579,346.2529361924738</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0AAC0414A4435745EB8F">
+		<name>Tuck Mosque</name>
+		<LookAt>
+			<longitude>72.64585737172798</longitude>
+			<latitude>34.0691206154648</latitude>
+			<altitude>344.454699338069</altitude>
+			<heading>-13.35211590698565</heading>
+			<tilt>15.36382374782121</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>263.236061733478</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64651608377962,34.0688143335767,343.8108249714577</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08E54E04F8435747901E">
+		<name>Ayan Gardens / Hot n Spicy</name>
+		<LookAt>
+			<longitude>72.64717282774961</longitude>
+			<latitude>34.07077732948039</latitude>
+			<altitude>350.5258571385913</altitude>
+			<heading>-13.35157252998592</heading>
+			<tilt>15.36339094263062</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>81.57621478183501</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64727377823863,34.07079800761188,350.3012223848903</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0FFF587EA64357481C5E">
+		<name>Raju Hotel</name>
+		<LookAt>
+			<longitude>72.64719284308113</longitude>
+			<latitude>34.07042992883719</latitude>
+			<altitude>349.8803698082666</altitude>
+			<heading>-13.35153220667272</heading>
+			<tilt>15.36348770971704</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>122.1920025159125</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64726814532705,34.07040973612323,349.5841363166971</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0DCFF74A97435749C01C">
+		<name>Incubation Center</name>
+		<LookAt>
+			<longitude>72.64551751980571</longitude>
+			<latitude>34.07164654757494</latitude>
+			<altitude>358.1868471212322</altitude>
+			<heading>-13.35230728384688</heading>
+			<tilt>15.363781379632</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>245.4536744198776</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64577186168206,34.07156358314293,357.2104553381378</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02DE8D231F43574B908C">
+		<name>ACB Entrance 1 / Faculty Cafe</name>
+		<LookAt>
+			<longitude>72.64273096563319</longitude>
+			<latitude>34.07030022613207</latitude>
+			<altitude>352.4435337178213</altitude>
+			<heading>-13.35291040429096</heading>
+			<tilt>15.36360920508237</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>173.1871016736841</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64303292822723,34.07017200967002,350.8380673848283</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E88B9590643574BA080">
+		<name>ACB Entrance 2</name>
+		<LookAt>
+			<longitude>72.64290201833262</longitude>
+			<latitude>34.07044198659752</latitude>
+			<altitude>352.8842253957315</altitude>
+			<heading>-13.35281457974399</heading>
+			<tilt>15.36360811621973</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>172.7300973583079</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64330576290935,34.07049922528977,352.1765098821384</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="077277AA2343574CD384">
+		<name>J44</name>
+		<LookAt>
+			<longitude>72.64318192835536</longitude>
+			<latitude>34.07020368475683</latitude>
+			<altitude>350.7455137558954</altitude>
+			<heading>-13.35265776926074</heading>
+			<tilt>15.3636134006734</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>174.9480429626419</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64354864343187,34.07036302192581,351.2681640776076</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02246A91C543574DDF5F">
+		<name>J8 | J24</name>
+		<LookAt>
+			<longitude>72.64289186373196</longitude>
+			<latitude>34.06854366835805</latitude>
+			<altitude>343.4618284911978</altitude>
+			<heading>-13.35110478052415</heading>
+			<tilt>15.36325757014928</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.58369202410631</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64151540005435,34.0689371848902,0 72.64216766212046,34.06893802185069,0 72.64299196806422,34.0684755524577,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="08AF3A3B8443574F46C0">
+		<name>Tennis Courts | J24</name>
+		<LookAt>
+			<longitude>72.64281756403093</longitude>
+			<latitude>34.06844659201224</latitude>
+			<altitude>343.3728542622286</altitude>
+			<heading>-13.35051782664587</heading>
+			<tilt>15.36349769821296</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>126.371931906051</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64266825203094,34.06810402905556,0 72.64257298553309,34.06839348699575,0 72.64295722493686,34.06845226192711,0 72.64299235629997,34.06847593495432,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="055AE4FF084357507536">
+		<name>J24 | J25</name>
+		<LookAt>
+			<longitude>72.64370960248831</longitude>
+			<latitude>34.06852140159861</latitude>
+			<altitude>343.7421293170319</altitude>
+			<heading>-16.39720668554077</heading>
+			<tilt>17.09253365852626</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>26.00077582178529</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64299246562302,34.06847572578612,0 72.64317884928801,34.06842022082458,0 72.6437001877007,34.068508288862,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0CF02C0313435751177E">
+		<name>Administration Block | J25</name>
+		<LookAt>
+			<longitude>72.64370437171695</longitude>
+			<latitude>34.06837295932007</latitude>
+			<altitude>343.7168498953263</altitude>
+			<heading>-16.39724885213294</heading>
+			<tilt>17.09275993605627</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>111.6124598113493</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64370098937131,34.06850662096851,0 72.64377054746063,34.06826181594199,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="027BC186E54357527950">
+		<name>FBS | J20</name>
+		<LookAt>
+			<longitude>72.64309888520896</longitude>
+			<latitude>34.06979385263336</latitude>
+			<altitude>348.1292745174305</altitude>
+			<heading>-16.39595415087856</heading>
+			<tilt>16.70228171550316</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>33.6330520945603</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64265318226715,34.06964140152406,0 72.64317795717204,34.06980624931887,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0D753D2880435752ED07">
+		<name>ACB Entrance 1 / Faculty Cafe | J21</name>
+		<LookAt>
+			<longitude>72.64326416149956</longitude>
+			<latitude>34.07004893913125</latitude>
+			<altitude>349.6672262802869</altitude>
+			<heading>-16.3957131673753</heading>
+			<tilt>16.64236777381531</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.57575079912568</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64303274032983,34.07017227460623,0 72.64325147009926,34.07002226551175,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0FDFFA673E4357580D56">
+		<name>J25 | J26</name>
+		<LookAt>
+			<longitude>72.64423586439702</longitude>
+			<latitude>34.06859614731075</latitude>
+			<altitude>343.4581893025343</altitude>
+			<heading>-16.39445825530052</heading>
+			<tilt>16.5684670507753</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.87986118312529</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64370081372962,34.06850761643028,0 72.6442741102816,34.06862132271151,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0B111331C34357597AEB">
+		<name>J26 | J64</name>
+		<LookAt>
+			<longitude>72.64426109739794</longitude>
+			<latitude>34.06866196701966</latitude>
+			<altitude>343.5402377411432</altitude>
+			<heading>-16.39430906284022</heading>
+			<tilt>16.52109481753618</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>26.18070642281509</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.6441036794124,34.06927850254356,0 72.64427370754377,34.06862145141857,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0CCA55755243575A2B91">
+		<name>J26 | Campus Main Gate</name>
+		<LookAt>
+			<longitude>72.64438255338864</longitude>
+			<latitude>34.06816044191361</latitude>
+			<altitude>342.5907273700403</altitude>
+			<heading>-16.39416542682815</heading>
+			<tilt>16.52109784285578</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>27.363789598935</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.6442739910301,34.06862139003937,0 72.64439688602057,34.06816407786152,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0D2C69CBB243575B53B4">
+		<name>J26 | J27</name>
+		<LookAt>
+			<longitude>72.64507488622863</longitude>
+			<latitude>34.06876150748942</latitude>
+			<altitude>342.9580217048886</altitude>
+			<heading>-16.3939265544202</heading>
+			<tilt>16.36263701249046</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.92309030313118</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64427388132044,34.06862205255026,0 72.64509993026194,34.06875432368636,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="010B03AE8043575BF354">
+		<name>LOGIK</name>
+		<LookAt>
+			<longitude>72.6447451805191</longitude>
+			<latitude>34.06865243495437</latitude>
+			<altitude>343.6642561254627</altitude>
+			<heading>-16.39401906978879</heading>
+			<tilt>16.36311720370177</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>215.4687445953459</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64514401438402,34.06862094160014,342.892442140344</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="043748216443575C3CE0">
+		<name>LOGIK | J27</name>
+		<LookAt>
+			<longitude>72.64514639730591</longitude>
+			<latitude>34.06867111043123</latitude>
+			<altitude>342.8698085949532</altitude>
+			<heading>-16.3939137217384</heading>
+			<tilt>16.30032271085728</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>26.1400876799371</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64510026430511,34.06875362556775,0 72.64514362492679,34.0686215336131,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0114805F3E43575CF466">
+		<name>J37</name>
+		<LookAt>
+			<longitude>72.64487298534493</longitude>
+			<latitude>34.07165242914711</latitude>
+			<altitude>359.8141815885388</altitude>
+			<heading>-16.39397199909015</heading>
+			<tilt>16.30094476156237</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>387.4694544906015</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64593361335932,34.07159791536719,356.8373271064663</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="065B9EA76A43575D0EB0">
+		<name>J38</name>
+		<LookAt>
+			<longitude>72.64551671329653</longitude>
+			<latitude>34.07181764154262</latitude>
+			<altitude>359.0209027174618</altitude>
+			<heading>-16.39361136103063</heading>
+			<tilt>16.3009468476824</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>388.2958981509728</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64544819393578,34.07214618104325,360.2658925895136</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05D0501AA743575DB180">
+		<name>J27 | J29</name>
+		<LookAt>
+			<longitude>72.6454908599999</longitude>
+			<latitude>34.06891684625455</latitude>
+			<altitude>343.5804915896134</altitude>
+			<heading>-16.3927161732817</heading>
+			<tilt>16.30003154879345</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.65475164654345</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64510010248625,34.06875430447717,0 72.64553584632768,34.06892375471714,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="07AECF663743575E6E60">
+		<name>Parents Lodge | J29</name>
+		<LookAt>
+			<longitude>72.64553761462631</longitude>
+			<latitude>34.06892027748973</latitude>
+			<altitude>343.6191858080293</altitude>
+			<heading>-16.39259101408719</heading>
+			<tilt>16.29288019853895</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.64261237887877</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64601681435796,34.06878396904693,0 72.64597052356827,34.06894882257224,0 72.64554551231839,34.06886881103664,0 72.64553553448381,34.06892397819205,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="03971042D843575EE7FC">
+		<name>J29 | J30</name>
+		<LookAt>
+			<longitude>72.64564671518825</longitude>
+			<latitude>34.0691343242157</latitude>
+			<altitude>344.8505044557143</altitude>
+			<heading>-16.39228152237498</heading>
+			<tilt>16.08212098031016</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.70398376478352</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64553544622152,34.06892436343533,0 72.64568941893191,34.0691550899902,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="08BE30E46443575FA8A7">
+		<name>J31</name>
+		<LookAt>
+			<longitude>72.64581297030423</longitude>
+			<latitude>34.0692590695792</latitude>
+			<altitude>345.3000589779877</altitude>
+			<heading>-16.39308029515513</heading>
+			<tilt>16.08258126698502</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>210.476057917258</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64607281067639,34.06921253533647,344.9118429227508</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00A4FBFCAB4357639356">
+		<name>J20 | J21</name>
+		<LookAt>
+			<longitude>72.64326787279774</longitude>
+			<latitude>34.07002787459668</latitude>
+			<altitude>349.5089264963994</altitude>
+			<heading>-16.39248369122938</heading>
+			<tilt>15.58838105463842</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.44198418162068</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.6431774640597,34.06980607825248,0 72.64325168827342,34.07002239592467,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0CFD19906043576407FC">
+		<name>J21 | J70</name>
+		<LookAt>
+			<longitude>72.64352841898699</longitude>
+			<latitude>34.07033296111916</latitude>
+			<altitude>351.1727246126254</altitude>
+			<heading>-16.39229806764148</heading>
+			<tilt>14.7442717507157</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.55410581852357</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64325223781813,34.07002294891065,0 72.64335270691952,34.07015306782966,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0505A01581435765603E">
+		<name>ACB Entrance 2 | J44</name>
+		<LookAt>
+			<longitude>72.64354662732673</longitude>
+			<latitude>34.07036333228719</latitude>
+			<altitude>351.2724719875449</altitude>
+			<heading>-16.39183462405583</heading>
+			<tilt>14.74427377962091</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>26.44883937820851</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64330571777279,34.07049893235314,0 72.64354865353326,34.07036382722189,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="09B92EFC50435766854F">
+		<name>J44 | J23</name>
+		<LookAt>
+			<longitude>72.64377305100133</longitude>
+			<latitude>34.07052684743828</latitude>
+			<altitude>351.2147799847086</altitude>
+			<heading>-16.42875388071689</heading>
+			<tilt>14.61507149184563</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.8457872148665</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64354764990772,34.07036390558117,0 72.64376666411897,34.07052240106018,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="007D6925EE43576709C9">
+		<name>Central Library | Library Forecourt</name>
+		<LookAt>
+			<longitude>72.6437610512438</longitude>
+			<latitude>34.07051466181712</latitude>
+			<altitude>351.2147827234679</altitude>
+			<heading>-16.42862933835996</heading>
+			<tilt>14.0996439735107</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.77654993117903</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64364103290262,34.07104000961369,0 72.643685,34.070778,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0C6F849FDB43579F6788">
+		<name>J30 | J34</name>
+		<LookAt>
+			<longitude>72.6457925483294</longitude>
+			<latitude>34.06936076088396</latitude>
+			<altitude>345.1301637809391</altitude>
+			<heading>-16.42723336207819</heading>
+			<tilt>14.06887116472651</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>69.42336504393097</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64568945368835,34.06915579147946,0 72.64591328727479,34.06946155125321,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="08A5BE472D4357A0527E">
+		<name>J34 | J35</name>
+		<LookAt>
+			<longitude>72.6463144009699</longitude>
+			<latitude>34.0700740145644</latitude>
+			<altitude>350.7372490899489</altitude>
+			<heading>-16.42688062268039</heading>
+			<tilt>13.74176938150964</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.52243652619836</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64591306742111,34.06946147020003,0 72.64632988303131,34.07002109903623,0 72.64632166340215,34.07009616198125,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="028B02BF6B4357A3A0DC">
+		<name>J52 | J39</name>
+		<LookAt>
+			<longitude>72.64632158650723</longitude>
+			<latitude>34.07003690675743</latitude>
+			<altitude>350.6197482454378</altitude>
+			<heading>-16.42649420482895</heading>
+			<tilt>13.74193401589458</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>103.2435385897224</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64662099376939,34.07042805224867,0 72.6464343107733,34.07011597041787,0 72.64643409098289,34.07011630942291,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0033888E7C4357A4D476">
+		<name>J39 | J40</name>
+		<LookAt>
+			<longitude>72.64678937860174</longitude>
+			<latitude>34.07102765477083</latitude>
+			<altitude>354.1663129225047</altitude>
+			<heading>-16.42636128858464</heading>
+			<tilt>13.68178078554089</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.49592714693063</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64662121555638,34.0704280146013,0 72.64679899101077,34.07104825971433,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="026A643EA54357A53E48">
+		<name>J50</name>
+		<LookAt>
+			<longitude>72.64660064731453</longitude>
+			<latitude>34.07115844632053</latitude>
+			<altitude>354.5671330408695</altitude>
+			<heading>-16.42637116564069</heading>
+			<tilt>13.68203572636459</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>145.3536904537214</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64689741184871,34.07119873635648,354.0650893563229</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EF3796EC64357A59E28">
+		<name>J40 | J50</name>
+		<LookAt>
+			<longitude>72.64688608117123</longitude>
+			<latitude>34.07118275277499</latitude>
+			<altitude>354.1199822962278</altitude>
+			<heading>-16.42629972149153</heading>
+			<tilt>13.67945004517881</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.51595548997739</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64679864541723,34.07104902574052,0 72.64689694159715,34.07119945048182,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0FE1407FD84357A61E78">
+		<name>GIKI Medical Center | J50</name>
+		<LookAt>
+			<longitude>72.64685138024694</longitude>
+			<latitude>34.07122285375628</latitude>
+			<altitude>354.27882687536</altitude>
+			<heading>-16.42637160253475</heading>
+			<tilt>13.48615352066936</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.55506189449716</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64668350061908,34.07132601462724,0 72.64689658742962,34.07119990286191,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="02999BB96F4357A7AAA0">
+		<name>J35 | J36</name>
+		<LookAt>
+			<longitude>72.64635010900484</longitude>
+			<latitude>34.07009248260363</latitude>
+			<altitude>350.8835324782877</altitude>
+			<heading>-16.42635401819632</heading>
+			<tilt>13.02573098441137</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.49536798734607</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.646130434797,34.07069451993753,0 72.64632124750992,34.07009597763339,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="08B44BE9FB4357A88A16">
+		<name>J30 | J31</name>
+		<LookAt>
+			<longitude>72.64605803423346</longitude>
+			<latitude>34.06919188339812</latitude>
+			<altitude>344.7633822999894</altitude>
+			<heading>-16.42638781901703</heading>
+			<tilt>12.83593597804392</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.18457086593116</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64568970236832,34.0691552744544,0 72.64607284922806,34.06921309430903,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0E092F05184357A91BC9">
+		<name>J31 | HBL Branch</name>
+		<LookAt>
+			<longitude>72.64597576588154</longitude>
+			<latitude>34.06936070182125</latitude>
+			<altitude>345.4432860863648</altitude>
+			<heading>-16.42637118336401</heading>
+			<tilt>12.21271867176916</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>169.9136829609051</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64607270753554,34.0692129993188,0 72.64615770913821,34.06939767446686,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="071AB67B1E4357AA77F3">
+		<name>J31 | J32</name>
+		<LookAt>
+			<longitude>72.64641012777066</longitude>
+			<latitude>34.0692676226636</latitude>
+			<altitude>345.7524354536181</altitude>
+			<heading>-16.42601819673397</heading>
+			<tilt>11.80081929562694</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.46968141285561</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64607283196094,34.06921355011324,0 72.64650204902379,34.0692880752171,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0DCA713BC14357AC6FC1">
+		<name>J32 | J33</name>
+		<LookAt>
+			<longitude>72.64660333195539</longitude>
+			<latitude>34.06885518112987</latitude>
+			<altitude>343.9093519546676</altitude>
+			<heading>-16.42576764972527</heading>
+			<tilt>11.76980222619594</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.21072099240883</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64650226852143,34.06928840678421,0 72.64665264138256,34.06882735452132,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0DBA5E964D4357ACDEBE">
+		<name>Tuck Mosque | J33</name>
+		<LookAt>
+			<longitude>72.64663212998204</longitude>
+			<latitude>34.06881886516818</latitude>
+			<altitude>343.6479058470321</altitude>
+			<heading>-16.4257458947796</heading>
+			<tilt>11.58228569105235</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.4426679208018</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64651654487172,34.06881516243119,0 72.6466530438925,34.06882731198161,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0329BA44554357ADD6EC">
+		<name>J51</name>
+		<LookAt>
+			<longitude>72.64627035103531</longitude>
+			<latitude>34.06964826677518</latitude>
+			<altitude>347.7952739694201</altitude>
+			<heading>-16.42589917955954</heading>
+			<tilt>11.57648031787472</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>116.059986174896</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64639441370039,34.06964744371394,347.5086499481747</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CC8D9765D4357AE722C">
+		<name>J32 | J51</name>
+		<LookAt>
+			<longitude>72.64651061919922</longitude>
+			<latitude>34.06928973362803</latitude>
+			<altitude>345.7770844952656</altitude>
+			<heading>-16.42575198721097</heading>
+			<tilt>11.57631948278392</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>26.93862840787915</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64639422819575,34.06964774162255,0 72.64650248039965,34.06928785309498,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="089FE24EBB4357AEF8E0">
+		<name>HBL Branch | J51</name>
+		<LookAt>
+			<longitude>72.64635315463282</longitude>
+			<latitude>34.06966005705747</latitude>
+			<altitude>347.7048855744475</altitude>
+			<heading>-16.42566869319872</heading>
+			<tilt>11.33383170252758</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.20325780541498</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.6461574982022,34.06939800542084,0 72.64639384265897,34.06964866186532,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0F32B04CF94357AF7ED7">
+		<name>J51 | J35</name>
+		<LookAt>
+			<longitude>72.64642157922937</longitude>
+			<latitude>34.06966108876095</latitude>
+			<altitude>347.6259997619935</altitude>
+			<heading>-16.42558093100696</heading>
+			<tilt>10.77539294022483</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.11159619434693</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64632133928315,34.07009615268323,0 72.64639370249351,34.06964879997482,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="04229285B04357B0ACB9">
+		<name>J35 | J52</name>
+		<LookAt>
+			<longitude>72.64644579205947</longitude>
+			<latitude>34.07009540372182</latitude>
+			<altitude>351.0294227584708</altitude>
+			<heading>-16.42540378956162</heading>
+			<tilt>10.69055431869743</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.2886614646559</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.6463213814429,34.0700968155842,0 72.64643361884345,34.07011572248165,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="055BE3472B4357B15FE6">
+		<name>J52</name>
+		<LookAt>
+			<longitude>72.64639790550814</longitude>
+			<latitude>34.07011251959918</latitude>
+			<altitude>351.0624912965027</altitude>
+			<heading>-16.42549275647486</heading>
+			<tilt>10.68789393712652</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.31868514742656</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64643386833156,34.07011581248466,351.097247682661</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08B6EE80094357B1B90F">
+		<name>J54</name>
+		<LookAt>
+			<longitude>72.64550848596464</longitude>
+			<latitude>34.07096183428376</latitude>
+			<altitude>355.2718960432048</altitude>
+			<heading>-16.4255482767188</heading>
+			<tilt>10.68846597703654</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>368.3155095572874</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64539083210036,34.07105160676856,355.4886589406241</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0DD191AEE14357B20B2F">
+		<name>J55</name>
+		<LookAt>
+			<longitude>72.64550848596464</longitude>
+			<latitude>34.07096183428376</latitude>
+			<altitude>355.2718960432048</altitude>
+			<heading>-16.4255482767188</heading>
+			<tilt>10.68846597703654</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>368.3155095572874</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64504988714579,34.07135685397118,357.1117218940674</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="044F8D98D54357B30780">
+		<name>J52 | J43</name>
+		<LookAt>
+			<longitude>72.64707976355301</longitude>
+			<latitude>34.07026508463403</latitude>
+			<altitude>349.4986624923102</altitude>
+			<heading>-16.42428597950046</heading>
+			<tilt>10.6878935580379</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.07946045283461</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64643327321865,34.07011571588794,0 72.64708384355953,34.07026535719434,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="02A7D996AB4357B36608">
+		<name>J43 | J42</name>
+		<LookAt>
+			<longitude>72.64707550869021</longitude>
+			<latitude>34.07028932810477</latitude>
+			<altitude>349.7114786833824</altitude>
+			<heading>-16.4242320763996</heading>
+			<tilt>10.67845090931088</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.06115014934039</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64709312772568,34.0703935740728,0 72.64708384480575,34.07026507476034,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="018DEE84F14357B41FE4">
+		<name>J39 | J42</name>
+		<LookAt>
+			<longitude>72.64708073701753</longitude>
+			<latitude>34.07039414494862</latitude>
+			<altitude>350.0406862441785</altitude>
+			<heading>-16.42407575803619</heading>
+			<tilt>10.67845094084576</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.67597073875731</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64662111859292,34.07042795043294,0 72.64709316092923,34.07039378545977,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="00B088E2C74357B4B378">
+		<name>J43 | Campus General Store</name>
+		<LookAt>
+			<longitude>72.64723828704345</longitude>
+			<latitude>34.07030123111575</latitude>
+			<altitude>348.9492240419367</altitude>
+			<heading>-16.42412257549825</heading>
+			<tilt>10.67249252925237</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.11146292315062</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64708363339859,34.07026487157295,0 72.6472714592332,34.070278267747,0 72.64726904063706,34.0703073973764,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0C3F4F2A914357B54944">
+		<name>Campus General Store | Raju Hotel</name>
+		<LookAt>
+			<longitude>72.64725290448619</longitude>
+			<latitude>34.07039834288421</latitude>
+			<altitude>349.6148224099949</altitude>
+			<heading>-16.42412217468655</heading>
+			<tilt>10.42669813955818</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.13891099519243</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64726867797081,34.07030724435696,0 72.64726810685718,34.07041022460838,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="098ACD40AD4357B67E5C">
+		<name>Raju Hotel | J42</name>
+		<LookAt>
+			<longitude>72.64724384316706</longitude>
+			<latitude>34.07038030644073</latitude>
+			<altitude>349.4849829554694</altitude>
+			<heading>-16.42311352781449</heading>
+			<tilt>10.41309787065527</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.87134051816065</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64709324550117,34.07039339138866,0 72.64726801900234,34.07041061416238,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0CFEDF7E984357BF5EC4">
+		<name>J42 | J41</name>
+		<LookAt>
+			<longitude>72.64704016029505</longitude>
+			<latitude>34.07059456735549</latitude>
+			<altitude>350.4706099254586</altitude>
+			<heading>-16.42318701555481</heading>
+			<tilt>10.35474963789458</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>127.51812213839</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64709320115389,34.07039337063674,0 72.64709232412847,34.07076031551865,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0C16BDADB94357C008B1">
+		<name>J41 | Ayan Gardens / Hot n Spicy</name>
+		<LookAt>
+			<longitude>72.64732015221526</longitude>
+			<latitude>34.07077363213885</latitude>
+			<altitude>350.0300895020542</altitude>
+			<heading>-16.42311053618764</heading>
+			<tilt>10.10884587262523</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.86915023502115</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64709191266341,34.070760240045,0 72.64727355403443,34.07079842489149,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0658ABA80C4357C0DEBC">
+		<name>J40 | J41</name>
+		<LookAt>
+			<longitude>72.64705821355136</longitude>
+			<latitude>34.07078958861132</latitude>
+			<altitude>350.7270596632941</altitude>
+			<heading>-16.42322531326001</heading>
+			<tilt>10.10884510889366</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.38534102598533</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.6467999490353,34.0710484890435,0 72.64705008040407,34.07082676495067,0 72.64709240585168,34.07076039097163,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0616FF6A954357C198A0">
+		<name>J36 | J37</name>
+		<LookAt>
+			<longitude>72.64611562955275</longitude>
+			<latitude>34.07067951868324</latitude>
+			<altitude>352.9913276026508</altitude>
+			<heading>-16.42340193292793</heading>
+			<tilt>10.10884488137566</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.23518494853306</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64593301395426,34.07159814982887,0 72.64613039567845,34.07069443533941,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="06529CF4DE4357C210A9">
+		<name>Incubation Center | J37</name>
+		<LookAt>
+			<longitude>72.64589133193066</longitude>
+			<latitude>34.07160798670412</latitude>
+			<altitude>357.0393469555985</altitude>
+			<heading>-16.42349333272584</heading>
+			<tilt>10.10884477254977</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.16629243163607</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64577007719753,34.07156667904966,0 72.64593296072746,34.07159834663435,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0526AA32444357C4060E">
+		<name>J36 | J59</name>
+		<LookAt>
+			<longitude>72.64606629030604</longitude>
+			<latitude>34.07072997836189</latitude>
+			<altitude>353.1553662967947</altitude>
+			<heading>-18.8579213527692</heading>
+			<tilt>8.464361940579796</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.1711568303017</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64581921189198,34.07084661928143,0 72.64613046769456,34.07069472612329,0 72.64612975778147,34.07069656174487,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="04AA8EDA7F4357C67200">
+		<name>J56</name>
+		<LookAt>
+			<longitude>72.64520558117597</longitude>
+			<latitude>34.07129464577161</latitude>
+			<altitude>356.7096344360567</altitude>
+			<heading>-18.85839864516568</heading>
+			<tilt>8.388448792209571</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>138.9877310135671</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64526461690762,34.07126693771342,356.460933171699</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="066611D1D64357C6D2A0">
+		<name>J54 | J56</name>
+		<LookAt>
+			<longitude>72.64536842018383</longitude>
+			<latitude>34.071087010193</latitude>
+			<altitude>355.6507490711857</altitude>
+			<heading>-18.85829590853508</heading>
+			<tilt>8.383970527006786</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.56151975311877</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64526409603749,34.07126757823483,0 72.64539049071384,34.07105256359844,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="02110F6C004357C81CE4">
+		<name>J59 | J60</name>
+		<LookAt>
+			<longitude>72.64528939178828</longitude>
+			<latitude>34.07070423347219</latitude>
+			<altitude>354.2167434629648</altitude>
+			<heading>-18.8581721879922</heading>
+			<tilt>8.384041810354036</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>79.92718653138581</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64581559315171,34.07084676786074,0 72.64520320997755,34.07076799803856,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0DDF3C35F14357C8C4F3">
+		<name>J59</name>
+		<LookAt>
+			<longitude>72.64578844834335</longitude>
+			<latitude>34.07084291465327</latitude>
+			<altitude>354.3442592712024</altitude>
+			<heading>-18.8579384596234</heading>
+			<tilt>8.383969748893314</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.96826591990612</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64581786703607,34.07084623910971,354.3218827221568</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A7DA52E5F4357CAA6A0">
+		<name>J54 | J59</name>
+		<LookAt>
+			<longitude>72.64578428500363</longitude>
+			<latitude>34.0708461669178</latitude>
+			<altitude>354.3651875414131</altitude>
+			<heading>-18.8604335411414</heading>
+			<tilt>8.076162918295235</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.96783133991812</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64539041002482,34.07105239316598,0 72.64581759354816,34.07084686173186,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0BD8D993244357CB01B4">
+		<name>J60</name>
+		<LookAt>
+			<longitude>72.64522173847296</longitude>
+			<latitude>34.07078480696953</latitude>
+			<altitude>354.74968943728</altitude>
+			<heading>-18.86065602169895</heading>
+			<tilt>8.075216269377615</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.11338376669755</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64520288227133,34.07076778486602,354.7354156858673</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0773BA16874357CB6F74">
+		<name>J54 | J60</name>
+		<LookAt>
+			<longitude>72.64522801056251</longitude>
+			<latitude>34.0707832279384</latitude>
+			<altitude>354.7221171591088</altitude>
+			<heading>-18.860435282923</heading>
+			<tilt>8.019302253037131</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>26.19678008797109</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64539013203468,34.07105228263816,0 72.6452027043991,34.07076763836603,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0C7D4E67F74357CBF5F0">
+		<name>J55 | J56</name>
+		<LookAt>
+			<longitude>72.64522494435002</longitude>
+			<latitude>34.07129732122979</latitude>
+			<altitude>356.7259411419019</altitude>
+			<heading>-18.86028380717736</heading>
+			<tilt>7.771243089439795</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.0065611084483</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64504969780481,34.07135722139368,0 72.64526427775193,34.07126761109553,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="07A29DB40B4357D12C7C">
+		<name>J60 | J61</name>
+		<LookAt>
+			<longitude>72.6444838396279</longitude>
+			<latitude>34.0703927459228</latitude>
+			<altitude>350.3754554527134</altitude>
+			<heading>-18.95442735846007</heading>
+			<tilt>7.759030572848594</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.24708954300422</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64519728133175,34.07076750966986,0 72.64489084820947,34.07054918700832,0 72.64452351070545,34.07039761816388,0 72.64442040393001,34.07028683962115,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0D603EFEC54357D1AE8C">
+		<name>J61</name>
+		<LookAt>
+			<longitude>72.64443544386775</longitude>
+			<latitude>34.0703490557616</latitude>
+			<altitude>350.1498143506786</altitude>
+			<heading>-18.95441885894573</heading>
+			<tilt>7.75903032354674</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.04180844267466</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64441725798835,34.07028942913566,350.1323539990645</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09B385DCAF4357D22A0B">
+		<name>J72</name>
+		<LookAt>
+			<longitude>72.6435032925928</longitude>
+			<latitude>34.06971156389309</latitude>
+			<altitude>346.7810258330339</altitude>
+			<heading>-18.9545551626435</heading>
+			<tilt>7.75921069428713</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>174.0761248523268</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64369150395454,34.06960497263463,346.900403536844</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="007784DB8E4357D570CC">
+		<name>J61 | J62</name>
+		<LookAt>
+			<longitude>72.64472670894263</longitude>
+			<latitude>34.07002185616765</latitude>
+			<altitude>346.9768476972845</altitude>
+			<heading>-18.95459522669255</heading>
+			<tilt>7.620369049175225</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.09402467683231</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64441732288793,34.07028334028993,0 72.64472920487383,34.0699956980547,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="031818F0A04357D67A51">
+		<name>FMCE | J62</name>
+		<LookAt>
+			<longitude>72.64522132278755</longitude>
+			<latitude>34.07008925750086</latitude>
+			<altitude>348.7616985671229</altitude>
+			<heading>-18.95440226361559</heading>
+			<tilt>7.054407553897306</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.07372109979315</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64472869958212,34.06999530985506,0 72.6452416657086,34.07009418226872,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="01404ADDC84357E6EB96">
+		<name>J64 | J65</name>
+		<LookAt>
+			<longitude>72.64441126685999</longitude>
+			<latitude>34.06943234248568</latitude>
+			<altitude>344.3364152423498</altitude>
+			<heading>-18.95500367828756</heading>
+			<tilt>6.78442667371147</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>166.1228706976181</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64410395264603,34.06927885329885,0 72.64434390722163,34.06944407915734,0 72.64447563509071,34.06960577525606,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="075EA4D6814357E744B0">
+		<name>J65</name>
+		<LookAt>
+			<longitude>72.64447919265859</longitude>
+			<latitude>34.06958929092596</latitude>
+			<altitude>344.4055921120628</altitude>
+			<heading>-18.95497305162113</heading>
+			<tilt>6.75781941957365</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99246333363772</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64447640287585,34.06960485804782,344.5528155667992</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EB2839B134357E936BC">
+		<name>FME | J65</name>
+		<LookAt>
+			<longitude>72.6445203729225</longitude>
+			<latitude>34.06951163831478</latitude>
+			<altitude>344.1077709407906</altitude>
+			<heading>-18.95500816878405</heading>
+			<tilt>6.757014426755066</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.20535827535696</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64447629694261,34.0696064713779,0 72.64461277481638,34.06949980575138,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0AAD8CD7674357E995B0">
+		<name>J67</name>
+		<LookAt>
+			<longitude>72.64425050673771</longitude>
+			<latitude>34.06976569582886</latitude>
+			<altitude>345.7766426001307</altitude>
+			<heading>-18.95506179056896</heading>
+			<tilt>6.757070585100617</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>78.28165809843996</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64427105611847,34.06971900230714,345.5162426051808</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="062A8AFC5D4357EBC188">
+		<name>J70</name>
+		<LookAt>
+			<longitude>72.64341283625966</longitude>
+			<latitude>34.07014735146173</latitude>
+			<altitude>350.1248857235803</altitude>
+			<heading>-18.9553070266301</heading>
+			<tilt>6.7344305364465</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99223445484404</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64335251072247,34.07015254742392,350.2498540740069</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EB7E78A484357EC2C1C">
+		<name>J70 | J44</name>
+		<LookAt>
+			<longitude>72.64352960373988</longitude>
+			<latitude>34.07033028499196</latitude>
+			<altitude>351.1584334072807</altitude>
+			<heading>-18.95533430861948</heading>
+			<tilt>6.647008630210796</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.07035165628622</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64335277389807,34.07015326681204,0 72.64354830819512,34.07036391539155,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0F9D33BD6A4357ED4004">
+		<name>J70 | J69</name>
+		<LookAt>
+			<longitude>72.64397373276812</longitude>
+			<latitude>34.0702446005701</latitude>
+			<altitude>350.7511905149892</altitude>
+			<heading>-18.95478225510233</heading>
+			<tilt>6.632351443293582</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>102.8586745523535</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64335245324951,34.0701547430973,0 72.6434980314518,34.07011902176783,0 72.64368623762476,34.07021012432497,0 72.64385040624153,34.07023714591148,0 72.64402879768376,34.07027310965306,0 72.64419874718949,34.07023709856236,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0374F4F5F44357EDFF5B">
+		<name>J44 | J69</name>
+		<LookAt>
+			<longitude>72.64420054943159</longitude>
+			<latitude>34.07026075651196</latitude>
+			<altitude>350.1442310545753</altitude>
+			<heading>-20.95734959619019</heading>
+			<tilt>9.200641224780149</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.95433907989081</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64354821247818,34.07036346281043,0 72.64363894201783,34.07038704266156,0 72.64379073185819,34.07033669645035,0 72.64419757993667,34.07023771161226,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0C5534662F4357EEBC24">
+		<name>J67 | J65</name>
+		<LookAt>
+			<longitude>72.64439440505318</longitude>
+			<latitude>34.06965794785918</latitude>
+			<altitude>344.9842536178726</altitude>
+			<heading>-20.95713681086482</heading>
+			<tilt>9.200642313585201</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.72534481979347</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64427117491347,34.06972031927683,0 72.64447596300202,34.06960537445953,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0C644AE5284357F08376">
+		<name>J67 | J75</name>
+		<LookAt>
+			<longitude>72.64452041752033</longitude>
+			<latitude>34.06999619477902</latitude>
+			<altitude>347.1816879988317</altitude>
+			<heading>-20.95693968778818</heading>
+			<tilt>9.147040447331378</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.06343604007726</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64426837175267,34.06972331126436,0 72.64457464624644,34.07002501603672,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="00717E15544357F193F8">
+		<name>J75 | J62</name>
+		<LookAt>
+			<longitude>72.64457977265231</longitude>
+			<latitude>34.07000766332719</latitude>
+			<altitude>347.3612308970775</altitude>
+			<heading>-0.2257896902642596</heading>
+			<tilt>0.451579934809527</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.9840469678702</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64457449486035,34.07002506877792,0 72.64472894504974,34.06999560588028,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0F002213EA4357F20E27">
+		<name>J68</name>
+		<LookAt>
+			<longitude>72.6447592637841</longitude>
+			<latitude>34.06974949307266</latitude>
+			<altitude>345.1774829762486</altitude>
+			<heading>-0.2257897320607334</heading>
+			<tilt>0.4515958485883675</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>247.2832909357385</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64504882882127,34.06989762497547,347.4940383065774</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09FD69A9F44357F25F0B">
+		<name>J62 | J68</name>
+		<LookAt>
+			<longitude>72.64494220295055</longitude>
+			<latitude>34.06993642913802</latitude>
+			<altitude>347.2506109547183</altitude>
+			<heading>-0.2257896848647543</heading>
+			<tilt>0.2783607085972417</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99482165437257</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64472923814169,34.06999498774546,0 72.64504863694128,34.0698980835476,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="07851C16A84357F2CFC8">
+		<name>FMCE | J68</name>
+		<LookAt>
+			<longitude>72.64505075059786</longitude>
+			<latitude>34.06994138846148</latitude>
+			<altitude>347.7330469277729</altitude>
+			<heading>-0.2257896883739085</heading>
+			<tilt>0.2783120677332221</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99638614232936</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64524254443525,34.07009362105622,0 72.6450495012504,34.06989789177243,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0FE5BF7E2D4357F3651F">
+		<name>J23 | J66</name>
+		<LookAt>
+			<longitude>72.64419933598475</longitude>
+			<latitude>34.07030562739659</latitude>
+			<altitude>350.466021305425</altitude>
+			<heading>-0.2257896931201018</heading>
+			<tilt>0.2783153815912442</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>101.0551791909711</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64377136289382,34.0705237176719,0 72.64399394095317,34.07049381620541,0 72.64429475283895,34.07033403176818,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0D0D4E2B0F4357F3B54E">
+		<name>J66</name>
+		<LookAt>
+			<longitude>72.64430843096973</longitude>
+			<latitude>34.07030357838072</latitude>
+			<altitude>350.3223586876359</altitude>
+			<heading>-0.2257896881378542</heading>
+			<tilt>0.2783120369572676</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.9945058595813</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64429521216114,34.07033357309773,350.5285375224245</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0024E644F44357F450D8">
+		<name>J68 | J34</name>
+		<LookAt>
+			<longitude>72.64584298959818</longitude>
+			<latitude>34.0695006770979</latitude>
+			<altitude>345.7793996932733</altitude>
+			<heading>-0.2257896891269332</heading>
+			<tilt>0.194372702255443</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>42.52179472022817</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64504932601587,34.0698987555366,0 72.64591296086542,34.06946129747457,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="05B6758A3C4357F602A0">
+		<name>J69 | J66</name>
+		<LookAt>
+			<longitude>72.64427775847716</longitude>
+			<latitude>34.07035453088445</latitude>
+			<altitude>350.6625341306368</altitude>
+			<heading>-0.2257896904775889</heading>
+			<tilt>0.194096212778482</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99465361677721</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.644199423925,34.07023724198756,0 72.64429526961217,34.07033408173513,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0A546639124357F672FF">
+		<name>J66 | J61</name>
+		<LookAt>
+			<longitude>72.64435419074931</longitude>
+			<latitude>34.07031027159129</latitude>
+			<altitude>350.3145838097458</altitude>
+			<heading>-0.22578968912283</heading>
+			<tilt>0.1727509299803702</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.072133434237</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64429536415884,34.07033439076017,0 72.64441824041418,34.07028613305887,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0B01658E294357F78E07">
+		<name>J10 | J17</name>
+		<LookAt>
+			<longitude>72.64179299411506</longitude>
+			<latitude>34.07007456999872</latitude>
+			<altitude>350.8501319930091</altitude>
+			<heading>359.77420877396</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.00004240862836</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64112985306448,34.07005589578453,0 72.64193074110719,34.07005199172659,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="065480AE3F4357F7F87F">
+		<name>J17 | J18</name>
+		<LookAt>
+			<longitude>72.64198178998642</longitude>
+			<latitude>34.06997070354169</latitude>
+			<altitude>350.2209178852167</altitude>
+			<heading>359.7742049874724</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.66492950986231</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64193139667091,34.07005104884202,0 72.64201766839594,34.06992781611158,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0950FCB52743580942C8">
+		<name>Incubation Center | J56</name>
+		<LookAt>
+			<longitude>72.64534288194444</longitude>
+			<latitude>34.0713323708684</latitude>
+			<altitude>356.9590763537298</altitude>
+			<heading>359.774192919413</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>50.98258325411734</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64577260523016,34.07156780741339,0 72.64550262628262,34.0713572257364,0 72.64526420330539,34.07126745110263,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0EBE18F11C43580AB6CE">
+		<name>J20 | Central Plaza</name>
+		<LookAt>
+			<longitude>72.64362854856246</longitude>
+			<latitude>34.06972100167859</latitude>
+			<altitude>346.5879037460314</altitude>
+			<heading>359.7741756285401</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.30591429017932</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.6431782721572,34.06980588881117,0 72.643406,34.069747,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0ADBB9677643580B6FF3">
+		<name>GIKI Cafe | J72</name>
+		<LookAt>
+			<longitude>72.64363192282734</longitude>
+			<latitude>34.06964028421004</latitude>
+			<altitude>345.9574872988575</altitude>
+			<heading>359.774171052649</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.39423832693956</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64369966501181,34.06970594554057,0 72.64369103542417,34.06960595862831,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="03C57B6C5F43580C2084">
+		<name>AHA Auditorium | J72</name>
+		<LookAt>
+			<longitude>72.64380914336611</longitude>
+			<latitude>34.06978172426367</latitude>
+			<altitude>346.5643797997188</altitude>
+			<heading>359.7741607874134</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>103.4570274574253</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64394054450023,34.06989543935368,0 72.64369103649268,34.06961019156921,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="01E82BFD4D43580C7B41">
+		<name>AHA Auditorium | J67</name>
+		<LookAt>
+			<longitude>72.64423825506962</longitude>
+			<latitude>34.0697449048111</latitude>
+			<altitude>345.6912281457079</altitude>
+			<heading>359.7741584960182</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.15298848960356</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64394275762375,34.0699007820154,0 72.64427036681666,34.06972055024377,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="052D977E5F43580CE1EC">
+		<name>FCSE / FEE | J22</name>
+		<LookAt>
+			<longitude>72.64365080478784</longitude>
+			<latitude>34.06949235617881</latitude>
+			<altitude>344.969280543512</altitude>
+			<heading>359.774153956618</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99643829192792</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64350502527844,34.0693336308366,0 72.64363754064759,34.0694784723293,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0CDD66003643580D60D3">
+		<name>J72 | J22</name>
+		<LookAt>
+			<longitude>72.64361550021869</longitude>
+			<latitude>34.06948265671296</latitude>
+			<altitude>344.6036069727485</altitude>
+			<heading>359.774150268646</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.98757038455005</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64369166901641,34.06960525301914,0 72.64363705587931,34.06947768641674,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0119267D9043580E14E0">
+		<name>J18 | FBS</name>
+		<LookAt>
+			<longitude>72.6426911498628</longitude>
+			<latitude>34.06969091241142</latitude>
+			<altitude>348.0431785773615</altitude>
+			<heading>14.00732128911272</heading>
+			<tilt>10.80167444455197</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>32.72541730363174</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64201765950369,34.06992772164994,0 72.64241873060529,34.07003634192208,0 72.64253228256629,34.07001375641805,0 72.64264665639814,34.06992168016275,0 72.64269790877412,34.06982730454923,0 72.64265361225381,34.06964169568981,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="01BFBA83AB43580E9856">
+		<name>J17 | J19</name>
+		<LookAt>
+			<longitude>72.64252103238843</longitude>
+			<latitude>34.07011708694072</latitude>
+			<altitude>351.1407492229237</altitude>
+			<heading>14.00706378551786</heading>
+			<tilt>10.66178386969652</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.14103174553384</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64193229654332,34.07005290201694,0 72.64253943959902,34.07011653094846,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="03385FDA9A43580EFDF4">
+		<name>J19 | J20</name>
+		<LookAt>
+			<longitude>72.64306612608924</longitude>
+			<latitude>34.06986027469528</latitude>
+			<altitude>348.6268695444268</altitude>
+			<heading>14.00726134262116</heading>
+			<tilt>10.55570315814879</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.14036538955224</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64253949732944,34.07011668909243,0 72.64317651370983,34.06980593988854,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="01CF4A1A3543581119D3">
+		<name>J16 | J19</name>
+		<LookAt>
+			<longitude>72.64251320616528</longitude>
+			<latitude>34.07013440883217</latitude>
+			<altitude>351.2654883267479</altitude>
+			<heading>14.00734779206661</heading>
+			<tilt>10.54892453633707</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.13505192489902</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64210778318709,34.07055494336613,0 72.64224491443801,34.07046061484654,0 72.64234277737826,34.07025144170509,0 72.64253917967297,34.07011678689319,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="095270C035435811B84C">
+		<name>J22 | J64</name>
+		<LookAt>
+			<longitude>72.64400283917738</longitude>
+			<latitude>34.069304705879</latitude>
+			<altitude>345.1425933174793</altitude>
+			<heading>14.00805294869534</heading>
+			<tilt>10.54895041756017</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>40.85564401825195</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64363626704309,34.06947848665862,0 72.64389979190425,34.06930250715666,0 72.64410471055831,34.06927979554958,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0A50EB7939435812E100">
+		<name>GIKI School / College</name>
+		<LookAt>
+			<longitude>72.64689010459863</longitude>
+			<latitude>34.069515673379</latitude>
+			<altitude>345.7928302661426</altitude>
+			<heading>14.01081888926182</heading>
+			<tilt>10.54946911631869</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>355.9185765205257</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64686905353757,34.06934554025525,345.6883645366141</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A0F66B8E44358135958">
+		<name>GIKI School / College | J32</name>
+		<LookAt>
+			<longitude>72.64683153930291</longitude>
+			<latitude>34.06936332315002</latitude>
+			<altitude>345.5459605753593</altitude>
+			<heading>14.01076092547805</heading>
+			<tilt>10.54892542885768</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.66729652219692</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64650239268397,34.0692883744095,0 72.6468694288985,34.06934578009906,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0CB5C0A3C143581413A7">
+		<name>J17 | Mess Entrance 1</name>
+		<LookAt>
+			<longitude>72.64171359626296</longitude>
+			<latitude>34.06982578320028</latitude>
+			<altitude>348.5635563286661</altitude>
+			<heading>14.00890090800154</heading>
+			<tilt>10.50761815039941</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>27.17628861451431</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64193096775369,34.07005196071985,0 72.64170953230493,34.06982301919054,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0590FF8F114358149D57">
+		<name>Mess Entrance 1 | J18</name>
+		<LookAt>
+			<longitude>72.64173252791964</longitude>
+			<latitude>34.06981081344184</latitude>
+			<altitude>348.5106166107806</altitude>
+			<heading>14.0090740722531</heading>
+			<tilt>10.4526369954902</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.18837488942609</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64201754728671,34.06992785945395,0 72.64170969601874,34.06982256099869,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0A22D2EFB1435816C504">
+		<name>J37 | J38</name>
+		<LookAt>
+			<longitude>72.64549523920418</longitude>
+			<latitude>34.07211519269547</latitude>
+			<altitude>360.1150173614015</altitude>
+			<heading>-19.4333130570542</heading>
+			<tilt>17.5269164008825</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>27.89685700101018</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.6459333781212,34.07159892392743,0 72.64570644801698,34.07201587603757,0 72.64544761185543,34.07214658987557,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="08242675D943581732D6">
+		<name>J38 | Girls Hostel 13</name>
+		<LookAt>
+			<longitude>72.64548737202675</longitude>
+			<latitude>34.07216467363779</latitude>
+			<altitude>360.1367525894982</altitude>
+			<heading>-19.43340772574234</heading>
+			<tilt>17.47631551411081</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>26.15676396267645</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64564899847592,34.07236211846047,0 72.64544704226266,34.07214671752494,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="03AA6CE2B343581B9DBC">
+		<name>J73</name>
+		<LookAt>
+			<longitude>72.64376262902489</longitude>
+			<latitude>34.07120399464883</latitude>
+			<altitude>356.8951936599392</altitude>
+			<heading>-19.43379999732047</heading>
+			<tilt>17.47677851366458</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>197.5999975465311</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64386073445918,34.07114794330347,357.9609661655614</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="024B0C6F1C43581C0ADB">
+		<name>Central Library | J73</name>
+		<LookAt>
+			<longitude>72.64383374757421</longitude>
+			<latitude>34.07128320652253</latitude>
+			<altitude>357.811592322185</altitude>
+			<heading>-19.43348716303672</heading>
+			<tilt>17.08924491935578</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.95740142020623</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64364025162746,34.07104260444091,0 72.6438076951126,34.07108867303091,0 72.64381182596789,34.07114611345634,0 72.64386010387909,34.07114886014111,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="045643AEF943581D1161">
+		<name>J73 | J55</name>
+		<LookAt>
+			<longitude>72.6439267640969</longitude>
+			<latitude>34.07119701682187</latitude>
+			<altitude>355.9543935973213</altitude>
+			<heading>-19.43391747834707</heading>
+			<tilt>16.54678971274371</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>129.1969567816159</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64504940019108,34.0713576459579,0 72.64468763020345,34.07132211097585,0 72.64386008573825,34.07114911576855,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="01C3C3648B4358244DE9">
+		<name>GIKI Helipad</name>
+		<description>Kept clear for air ambulance; not an assembly point (no longer a safe zone).</description><LookAt>
+			<longitude>72.64404109861826</longitude>
+			<latitude>34.07267430281367</latitude>
+			<altitude>371.7681815926143</altitude>
+			<heading>340.5663559601609</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.000019231029</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<Point>
+			<coordinates>72.64405692348799,34.07268883884451,371.7681825460874</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0947D0E097435826A014">
+		<name>GIKI Helipad | J38</name>
+		<LookAt>
+			<longitude>72.64404924386106</longitude>
+			<latitude>34.07270145751859</latitude>
+			<altitude>371.7681920341341</altitude>
+			<heading>340.566819493735</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>24.99999605342964</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64544795253711,34.07214675384157,0 72.64420089273472,34.07191138649407,0 72.64387922689335,34.07208852205478,0 72.64338421879678,34.07245684655201,0 72.64344859299081,34.07259149728464,0 72.6437934406556,34.07257946621481,0 72.6440565625979,34.072688769171,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0AFCF119B6435B2D92B7">
+		<name>Brabers Building | J55</name>
+		<LookAt>
+			<longitude>72.64504171767148</longitude>
+			<latitude>34.0713842528324</latitude>
+			<altitude>357.6337503490755</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>25.00157792458594</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.64504352379174,34.07153996999229,0 72.64505008935286,34.07135749429457,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+<Placemark id="9012E79F07377BC89BAE"><name>Central Plaza</name><description>SAFE ZONE. Paved plaza and parking west of GIKI Cafe. Assembly point for the academic core. Est. usable area 2000 m2, capacity ~933 people.</description><styleUrl>#safe_zone</styleUrl><Point><coordinates>72.643406,34.069747,0</coordinates></Point></Placemark>
+	<Placemark id="F1D65B1FF732344184B6"><name>Library Forecourt</name><description>SAFE ZONE. Paved forecourt and parking south of the Central Library. Assemble at the south end, away from the building. Est. usable area 1500 m2, capacity ~700 people.</description><styleUrl>#safe_zone</styleUrl><Point><coordinates>72.643685,34.070778,0</coordinates></Point></Placemark>
+	<Placemark id="E6B230A67EC47017D325"><name>Brabers Yard</name><description>SAFE ZONE. Open yard south of Brabers Building. Serves the north-east: Incubation Center, Girls Hostel 13, Medical Center. Est. usable area 1200 m2, capacity ~560 people.</description><styleUrl>#safe_zone</styleUrl><Point><coordinates>72.64518,34.07114,0</coordinates></Point></Placemark>
+	<Placemark id="6FF20C5B6E1B72B7B18E"><name>School Ground</name><description>SAFE ZONE. Playground between GIKI Secondary School and the College. Serves the school and the east side. Est. usable area 1500 m2, capacity ~700 people.</description><styleUrl>#safe_zone</styleUrl><Point><coordinates>72.64761,34.06913,0</coordinates></Point></Placemark>
+	<Placemark id="2E59654C7C92F9AD1285">
+		<name>Library Forecourt | J23</name>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.643685,34.070778,0 72.64376674455718,34.07052251025112,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="8B11DF2FB158F0011A03">
+		<name>Central Plaza | GIKI Cafe</name>
+		<styleUrl>#__managed_style_086069EFEB438F767764</styleUrl>
+		<LineString>
+			<coordinates>
+				72.643406,34.069747,0 72.64369964805942,34.06970660064418,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="7F1C3F91C832DB508A81"><name>Brabers Yard | J56</name><styleUrl>#__managed_style_07D1C66326438F767774</styleUrl><LineString><coordinates>72.64518,34.07114,0 72.64526461690762,34.07126693771342,0</coordinates></LineString></Placemark>
+	<Placemark id="91BB1C963B4E4F37E72F"><name>GIKI School / College | School Ground</name><styleUrl>#__managed_style_07D1C66326438F767774</styleUrl><LineString><coordinates>72.64686905353757,34.06934554025525,0 72.646967,34.069099,0 72.64761,34.06913,0</coordinates></LineString></Placemark>
+	<Placemark id="55F007D56BD6A68D32D8"><name>J8 | Main Ground</name><styleUrl>#__managed_style_07D1C66326438F767774</styleUrl><LineString><coordinates>72.6415162480734,34.06893666082805,0 72.64161244639389,34.06833862082195,0</coordinates></LineString></Placemark>
+	</Document>
+</kml>
